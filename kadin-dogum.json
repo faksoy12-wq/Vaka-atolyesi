@@ -9,7 +9,7 @@
 "sourceBox": "Önemli anatomik oluşumlar · Burch ve sakrospinöz fiksasyon",
 "question": "Stres üriner inkontinans için Burch operasyonunda hangi ligament kullanılır?",
 "answer": "Cooper (pektineal) ligament.",
-"image": "assets/sources/khd-p5-1.webp"
+"image": "assets/sources/khd-p5-b1.webp"
 },
 {
 "n": 1693,
@@ -21,7 +21,7 @@
 "sourceBox": "Önemli anatomik oluşumlar · Sakrospinöz ligament fiksasyonu",
 "question": "Vajinal cuff için sakrospinöz ligament fiksasyonunda fazla kanama olursa hangi damar yaralanmış olabilir?",
 "answer": "A. glutealis inferior.",
-"image": "assets/sources/khd-p5-1.webp"
+"image": "assets/sources/khd-p5-b1.webp"
 },
 {
 "n": 1694,
@@ -33,7 +33,7 @@
 "sourceBox": "M. levator ani",
 "question": "M. levator ani'nin kaynakta sayılan temel görevleri nelerdir?",
 "answer": "Pelvik relaksasyondan korur; miksiyon ve defekasyona yardım eder; doğumda fetal başa destek olur. Vajinal doğumda hasarlanması pelvik organ prolapsusuyla ilişkilendirilmiştir.",
-"image": "assets/sources/khd-p3-1.webp"
+"image": "assets/sources/khd-p3-b1.webp"
 },
 {
 "n": 1695,
@@ -165,7 +165,7 @@
 "sourceBox": "Tuba uterina",
 "question": "Tuba uterinanın overden uterusa doğru bölümleri hangi sırayla dizilir?",
 "answer": "İnfundibulum → ampulla → istmus → interstisyel bölüm. İnterstisyel kısım en dar ve uterus duvarı içindeki kısımdır.",
-"image": "assets/sources/khd-p4-5.webp"
+"image": "assets/sources/khd-p4-b1.webp"
 },
 {
 "n": 1706,
@@ -189,7 +189,7 @@
 "sourceBox": "Üreterin yaralanabileceği anatomik noktalar",
 "question": "Jinekolojik cerrahide üreterin yaralanabileceği dört kritik lokalizasyon hangileridir?",
 "answer": "İnfundibulopelvik ligament düzeyi; uterosakral ligamentin lateralinde pelvis yan duvarı; kardinal ligament içinde uterin arterin altından geçtiği nokta; mesaneye girdiği ön-üst vajen seviyesi. Histerektomide en sık yaralanma uterin arter hizasında belirtilmiştir.",
-"image": "assets/sources/khd-p5-2.webp"
+"image": "assets/sources/khd-p5-b2.webp"
 },
 {
 "n": 1708,
@@ -204,18 +204,6 @@
 "image": "assets/sources/khd-p5-3.webp"
 },
 {
-"n": 1709,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 6,
-"bookPage": 4,
-"subject": "Jinekolojik Anatomi ve Cerrahi",
-"sourceType": "Tablo",
-"sourceBox": "Anormal kolposkopik bulgular",
-"question": "Kolposkopide asetobeyaz epitel, lökoplaki, punktuasyon ve mozaik görünüm kaynakta neyle ilişkilendirilmiştir?",
-"answer": "Asetobeyaz epitel: asetik asidin hücre proteinlerini koagüle etmesi. Lökoplaki: HPV ile ilişkili keratin tabakası. Punktuasyon: yüzeyde sonlanan dilate kapillerler (LSIL). Mozaik görünüm: asetobeyaz epitel blokları ve çevre kapiller damarlar (HSIL).",
-"image": "assets/sources/khd-p6-1.webp"
-},
-{
 "n": 1710,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 6,
@@ -226,18 +214,6 @@
 "question": "Schiller testinde iyot tutulması neyi gösterir; boya tutmayan alanlarda ne yapılır?",
 "answer": "Glikojenden zengin matür skuamöz hücreler iyotu tutar. Boya tutmayan alanlar Schiller pozitif/iyot negatif kabul edilir ve biyopsi alınması gerekir.",
 "image": "assets/sources/khd-p6-2.webp"
-},
-{
-"n": 1711,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 6,
-"bookPage": 4,
-"subject": "Jinekolojik Anatomi ve Cerrahi",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Histerosalpingografi (HSG)",
-"question": "HSG hangi yapıları değerlendirmede kullanılır ve kaynakta belirtilen en sık komplikasyonu nedir?",
-"answer": "Endometriyal kavite sınırları, submüköz miyomlar, dıştan bası yapan kitleler, peritubal yapışıklıklar ve uterotubal bileşke tıkanıklıklarını dolaylı değerlendirmede kullanılır. En sık komplikasyonu pelvik enfeksiyondur.",
-"image": "assets/sources/khd-p6-3.webp"
 },
 {
 "n": 1712,
@@ -261,19 +237,7 @@
 "sourceBox": "Laparoskopide trokar yaralanmaları",
 "question": "Laparoskopide umblikal ana trokar ve lateral trokar girişlerinde kaynakta hangi damar ve sinir yaralanmaları vurgulanmıştır?",
 "answer": "Umblikal ana trokar girişinde sağ ana iliak arter ve aort; lateral trokar girişinde a. epigastrica inferior; lateral trokar sırasında iliohipogastrik ve ilioinguinal sinirler.",
-"image": "assets/sources/khd-p7-1.webp"
-},
-{
-"n": 1714,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 7,
-"bookPage": 5,
-"subject": "Jinekolojik Anatomi ve Cerrahi",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Laparoskopi",
-"question": "Laparoskopi kaynakta hangi jinekolojik durumların değerlendirilmesinde altın standart olarak belirtilmiştir?",
-"answer": "İç genital organlar, periton ve tubal pasajın değerlendirilmesi; endometriozis ve adezyonların tanısı. Endometriyal yüzey laparoskopiyle değerlendirilemez.",
-"image": "assets/sources/khd-p7-2.webp"
+"image": "assets/sources/khd-p7-b1.webp"
 },
 {
 "n": 1715,
@@ -348,18 +312,6 @@
 "image": "assets/sources/khd-p8-2.webp"
 },
 {
-"n": 1721,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 8,
-"bookPage": 6,
-"subject": "Üreme Fizyolojisi",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Ovaryan peptidler",
-"question": "İnhibin-A, inhibin-B, aktivin ve follistatinin temel etkileri nelerdir?",
-"answer": "İnhibin-B folliküler, inhibin-A luteal fazda FSH'ı inhibe eder. İnhibin-B over rezervini; inhibin-A kaynakta Down sendromu taramasını değerlendirmede kullanılır. Aktivin FSH'ı aktive eder; follistatin aktivini bağlayarak FSH'ı dolaylı inhibe eder.",
-"image": "assets/sources/khd-p8-3.webp"
-},
-{
 "n": 1722,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 8,
@@ -381,31 +333,7 @@
 "sourceBox": "Östrojenin karaciğer üzerine etkileri",
 "question": "Östrojenin karaciğerde sentezini artırdığı protein ve lipid parametreleri nelerdir?",
 "answer": "SHBG, transkortin, tiroksin bağlayıcı globülin, anjiyotensinojen, pıhtılaşma faktörleri ve trigliseridleri artırır; antitrombin yapımını azaltır. Total kolesterol ve HDL artar, LDL azalır.",
-"image": "assets/sources/khd-p9-1.webp"
-},
-{
-"n": 1724,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 9,
-"bookPage": 7,
-"subject": "Üreme Fizyolojisi",
-"sourceType": "Tablo",
-"sourceBox": "Östrojen ve progesteronun genital sistem etkileri",
-"question": "Östrojen ve progesteronun vajinal epitel, pH ve servikal mukus üzerindeki etkileri nasıl karşılaştırılmıştır?",
-"answer": "Östrojen yüzeyel vajinal hücreleri artırır, vajinal pH'ı düşürür; servikal mukusu daha elastik hale getirir. Progesteron intermediate hücreleri artırır, vajinal pH'ı yükseltir ve servikal mukus tıkacı oluşturur.",
-"image": "assets/sources/khd-p9-2.webp"
-},
-{
-"n": 1725,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 9,
-"bookPage": 7,
-"subject": "Üreme Fizyolojisi",
-"sourceType": "Tablo",
-"sourceBox": "Selektif östrojen reseptör modülatörleri",
-"question": "Kaynak tablosunda raloksifenin meme, genital sistem, kemik ve lipid üzerindeki etkileri nasıldır?",
-"answer": "Meme ve genital sistemde negatif; kemik ve lipid üzerinde pozitif etki (+) olarak gösterilmiştir.",
-"image": "assets/sources/khd-p9-3.webp"
+"image": "assets/sources/khd-p9-b1.webp"
 },
 {
 "n": 1726,
@@ -441,7 +369,7 @@
 "sourceBox": "Gametogenez",
 "question": "Oogenezde mayoz bölünmeler hangi aşamalarda tamamlanır?",
 "answer": "Primer oosit doğumdan önce profaz I'de duraklar; ovulasyon öncesinde mayoz I tamamlanır ve sekonder oosit oluşur. Sekonder oosit mayoz II'de metafazda durur; döllenme olursa mayoz II tamamlanır.",
-"image": "assets/sources/khd-p10-1.webp"
+"image": "assets/sources/khd-p10-b1.webp"
 },
 {
 "n": 1729,
@@ -453,7 +381,7 @@
 "sourceBox": "Uterin anomaliler",
 "question": "Vajinal muayenede iki ayrı serviks ve USG'de iki ayrı uterus-tuba görünümü hangi uterin anomaliyi düşündürür?",
 "answer": "Uterus didelfis.",
-"image": "assets/sources/khd-p11-1.webp"
+"image": "assets/sources/khd-p11-b1.webp"
 },
 {
 "n": 1730,
@@ -489,7 +417,7 @@
 "sourceBox": "Hipergonadotropik primer amenore · Turner",
 "question": "Kısa boy, ayrık meme başları, düşük saç çizgisi ve hipergonadotropik primer amenore hangi sendromu düşündürür?",
 "answer": "Turner sendromu.",
-"image": "assets/sources/khd-p13-1.webp"
+"image": "assets/sources/khd-p13-b1.webp"
 },
 {
 "n": 1733,
@@ -501,7 +429,7 @@
 "sourceBox": "Hipergonadotropik primer amenore · Swyer",
 "question": "Normal boyda, 46,XY karyotipli, hipergonadotropik primer amenoreli bir hastada hangi gonadal disgenez düşünülür?",
 "answer": "Swyer sendromu (46,XY saf gonadal disgenezisi).",
-"image": "assets/sources/khd-p13-1.webp"
+"image": "assets/sources/khd-p13-b1.webp"
 },
 {
 "n": 1734,
@@ -513,7 +441,7 @@
 "sourceBox": "Gonadektomi gereken cinsiyet gelişim bozuklukları",
 "question": "Kaynakta gonadektomi yapılması gereken üç cinsiyet gelişim bozukluğu ve zamanlamaları nasıl verilmiştir?",
 "answer": "46,XY saf gonadal disgenezisi (Swyer) ve 45,XO/46,XY mozaik Turner'da tanı konur konmaz; 5α-redüktaz eksikliği ve testiküler feminizasyonda kaynakta belirtilen özel zamanlama dikkate alınarak gonadektomi planlanır. Bu son iki tabloda notta pubertal gelişim tamamlandıktan sonra karar vurgulanmıştır.",
-"image": "assets/sources/khd-p13-2.webp"
+"image": "assets/sources/khd-p13-b2.webp"
 },
 {
 "n": 1735,
@@ -525,7 +453,7 @@
 "sourceBox": "GnRH bağımsız puberte prekoks",
 "question": "Çocukta puberte prekoks bulguları, kemikte poliostotik fibröz displazi ve ciltte café-au-lait lekeleri varsa en olası tanı nedir?",
 "answer": "McCune–Albright sendromu.",
-"image": "assets/sources/khd-p14-1.webp"
+"image": "assets/sources/khd-p14-b1.webp"
 },
 {
 "n": 1736,
@@ -540,18 +468,6 @@
 "image": "assets/sources/khd-p14-2.webp"
 },
 {
-"n": 1737,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 13,
-"bookPage": 11,
-"subject": "Puberte ve Cinsiyet Gelişimi",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Puberte başlangıcı",
-"question": "Pubertenin başlamasında sorumlu mediatörler ve yaklaşan pubertal gelişimin ilk göstergesi olarak verilen bulgu nedir?",
-"answer": "Kisspeptin ve nörokinin B puberte başlangıcında rol alır. İlk göstergelerden biri nazal kök ve pina çevresinde sebase bezlerin gelişmesidir.",
-"image": "assets/sources/khd-p13-3.webp"
-},
-{
 "n": 1738,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 15,
@@ -561,19 +477,7 @@
 "sourceBox": "AMH ve over rezervi",
 "question": "Anti-Müllerian hormonun kaynaktaki temel klinik kullanım alanı nedir?",
 "answer": "Over rezervini değerlendirmede kullanılır; salınımı primordial folliküllerde çok az, preantral ve küçük antral folliküllerde yüksektir ve gonadotropinlerden bağımsızdır.",
-"image": "assets/sources/khd-p15-1.webp"
-},
-{
-"n": 1739,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 18,
-"bookPage": 16,
-"subject": "Amenore",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Amenoreye yaklaşım",
-"question": "Primer amenore değerlendirmesinde kaynak algoritmasının ilk adımı nedir?",
-"answer": "Önce gebeliği ekarte etmek; ardından gonadotropinler (FSH/LH), prolaktin, TSH ve klinik duruma göre görüntüleme/karyotip değerlendirmesi yapmak.",
-"image": "assets/sources/khd-p18-1.webp"
+"image": "assets/sources/khd-p15-b1.webp"
 },
 {
 "n": 1740,
@@ -585,7 +489,7 @@
 "sourceBox": "Hipogonadotropik amenore · Sheehan",
 "question": "Doğum sonrası hipovolemik şok, laktasyonun başlamaması ve amenore birlikteliği hangi tanıyı düşündürür?",
 "answer": "Sheehan sendromu (akut hipofizer nekroz).",
-"image": "assets/sources/khd-p17-1.webp"
+"image": "assets/sources/khd-p17-b1.webp"
 },
 {
 "n": 1741,
@@ -597,7 +501,7 @@
 "sourceBox": "Normogonadotropik amenore · Müllerian agenezi",
 "question": "46,XX karyotipli, overleri bulunan ancak uterus ve vajen üst kısmı olmayan, kör vajen saptanan primer amenoreli hastada en olası tanı nedir?",
 "answer": "Müllerian agenezi / Mayer–Rokitansky–Küster–Hauser (MRKH) sendromu.",
-"image": "assets/sources/khd-p17-2.webp"
+"image": "assets/sources/khd-p17-b2.webp"
 },
 {
 "n": 1742,
@@ -609,7 +513,7 @@
 "sourceBox": "Endometriyal hasar sonrası amenore",
 "question": "Kürtaj, sezaryen veya miyomektomi sonrası bazal endometriyum hasarıyla hipomenore/amenore gelişmesi hangi sendromu düşündürür?",
 "answer": "Asherman sendromu.",
-"image": "assets/sources/khd-p17-3.webp"
+"image": "assets/sources/khd-p17-b3.webp"
 },
 {
 "n": 1743,
@@ -621,7 +525,7 @@
 "sourceBox": "Amenore sınıflaması",
 "question": "Kaynakta FSH düzeyine göre amenore grupları nasıl ayrılmıştır?",
 "answer": "Hipergonadotropik: FSH >20 IU/mL; normogonadotropik: 5–20 IU/mL; hipogonadotropik: <5 IU/mL.",
-"image": "assets/sources/khd-p17-4.webp"
+"image": "assets/sources/khd-p17-b4.webp"
 },
 {
 "n": 1744,
@@ -633,7 +537,7 @@
 "sourceBox": "Normogonadotropik amenore",
 "question": "Kaynakta normogonadotropik amenorenin başlıca nedenleri hangileridir?",
 "answer": "Müllerian agenezi, servikovajinal septum/atresiler, serviks-vajen yokluğu ve RKHM sendromu gibi anatomik nedenler; ayrıca gebelik ve bazı endokrin nedenler ayırıcı tanıda değerlendirilir.",
-"image": "assets/sources/khd-p17-5.webp"
+"image": "assets/sources/khd-p17-b2.webp"
 },
 {
 "n": 1745,
@@ -645,7 +549,7 @@
 "sourceBox": "Hipogonadotropik amenore nedenleri",
 "question": "Hipogonadotropik amenore nedenleri kaynakta hangi ana gruplar altında toplanmıştır?",
 "answer": "Fizyolojik/konstitüsyonel gecikme; Kallmann sendromu; SSS tümörleri (özellikle kraniofaringioma); hipofizer lezyonlar; anoreksiya, malnütrisyon, stres/aşırı egzersiz; hiperprolaktinemi ve hipotiroidi.",
-"image": "assets/sources/khd-p17-6.webp"
+"image": "assets/sources/khd-p17-b5.webp"
 },
 {
 "n": 1746,
@@ -669,7 +573,7 @@
 "sourceBox": "Anormal uterin kanama",
 "question": "45 yaş ve üzerindeki anormal uterin kanamalı hastada kaynakta özellikle hangi tanısal işlem vurgulanmıştır?",
 "answer": "Endometriyal örnekleme / biyopsi.",
-"image": "assets/sources/khd-p19-1.webp"
+"image": "assets/sources/khd-p19-b1.webp"
 },
 {
 "n": 1748,
@@ -693,7 +597,7 @@
 "sourceBox": "PALM–COEIN sınıflaması",
 "question": "PALM grubu yapısal anormal uterin kanama nedenleri nelerdir?",
 "answer": "Polip, adenomyozis, leiomyom ve malignite/hiperplazi.",
-"image": "assets/sources/khd-p19-3.webp"
+"image": "assets/sources/khd-p19-b2.webp"
 },
 {
 "n": 1750,
@@ -705,7 +609,7 @@
 "sourceBox": "PALM–COEIN sınıflaması",
 "question": "COEIN grubu yapısal olmayan anormal uterin kanama nedenleri nelerdir?",
 "answer": "Koagülopati, ovulatuvar disfonksiyon, endometriyal nedenler, iyatrojenik nedenler ve henüz sınıflandırılmamış nedenler.",
-"image": "assets/sources/khd-p19-3.webp"
+"image": "assets/sources/khd-p19-b2.webp"
 },
 {
 "n": 1751,
@@ -717,7 +621,7 @@
 "sourceBox": "Hiperandrojenizm · normal androjen düzeyleri",
 "question": "Hirsutizmi olan ancak serum testosteron ve DHEA-S düzeyleri normal bulunan hastada kaynakta hangi mekanizma vurgulanmıştır?",
 "answer": "Artmış 5α-redüktaz aktivitesi nedeniyle periferal androjenik aktivite artışı (idiopatik hirsutizm).",
-"image": "assets/sources/khd-p20-1.webp"
+"image": "assets/sources/khd-p20-b1.webp"
 },
 {
 "n": 1752,
@@ -729,7 +633,7 @@
 "sourceBox": "Hiperandrojenizm · HAIR-AN",
 "question": "Hiperandrojenizm ve insülin direnci ile birlikte akantozis nigrikans bulunan hastada en olası tanı nedir?",
 "answer": "HAIR-AN sendromu.",
-"image": "assets/sources/khd-p20-2.webp"
+"image": "assets/sources/khd-p20-b2.webp"
 },
 {
 "n": 1753,
@@ -741,7 +645,7 @@
 "sourceBox": "Hirsutizm nedenleri ve tedavisi",
 "question": "Kaynakta hirsutizm nedenleri hangi ana gruplara ayrılmıştır?",
 "answer": "Over kaynaklı nedenler (özellikle PKOS ve ovaryan tümörler); adrenal nedenler (geç başlangıçlı adrenal hiperplazi, adrenal tümör, Cushing); ilaçlar ve diğer endokrin nedenler.",
-"image": "assets/sources/khd-p20-1.webp"
+"image": "assets/sources/khd-p20-b1.webp"
 },
 {
 "n": 1754,
@@ -777,7 +681,7 @@
 "sourceBox": "PKOS tedavisi",
 "question": "Gebelik istemeyen ve gebelik isteyen PKOS hastasında kaynakta hangi temel tedavi yaklaşımları verilmiştir?",
 "answer": "Gebelik istemeyende kombine oral kontraseptifler ve gerektiğinde antiandrojenler; gebelik isteğinde ovulasyon indüksiyonu (kaynakta klomifen sitrat ve aromataz inhibitörleri belirtilmiştir).",
-"image": "assets/sources/khd-p21-3.webp"
+"image": "assets/sources/khd-p21-b1.webp"
 },
 {
 "n": 1757,
@@ -813,7 +717,7 @@
 "sourceBox": "Adenomyozis",
 "question": "40 yaş üstü multipar hastada menoraji ve dismenore, muayenede büyük/yuvarlak uterus saptanması hangi tanıyı düşündürür?",
 "answer": "Adenomyozis.",
-"image": "assets/sources/khd-p31-1.webp"
+"image": "assets/sources/khd-p31-b1.webp"
 },
 {
 "n": 1760,
@@ -825,7 +729,7 @@
 "sourceBox": "Endometriozis",
 "question": "Reprodüktif dönemde kronik pelvik ağrı, dismenore, disparoni ve infertilite; muayenede nodülarite saptanması hangi tanıyı düşündürür?",
 "answer": "Endometriozis.",
-"image": "assets/sources/khd-p31-2.webp"
+"image": "assets/sources/khd-p31-b2.webp"
 },
 {
 "n": 1761,
@@ -849,7 +753,7 @@
 "sourceBox": "Endometriozis ilişkili değişiklikler",
 "question": "Kaynakta endometriozis odağında hormon reseptörleri ve inflamasyonla ilgili hangi değişiklikler vurgulanmıştır?",
 "answer": "Progesteron reseptörlerinde azalma/direnç, östrojenik etkinlikte artış ve lokal inflamatuvar yanıt vurgulanmıştır.",
-"image": "assets/sources/khd-p31-3.webp"
+"image": "assets/sources/khd-p31-b3.webp"
 },
 {
 "n": 1763,
@@ -861,7 +765,7 @@
 "sourceBox": "Myom dejenerasyonları",
 "question": "Gebelikte en sık görülen myom dejenerasyonu hangisidir?",
 "answer": "Kırmızı (karneöz) dejenerasyon.",
-"image": "assets/sources/khd-p33-1.webp"
+"image": "assets/sources/khd-p33-b1.webp"
 },
 {
 "n": 1764,
@@ -873,7 +777,7 @@
 "sourceBox": "Myomların FIGO sınıflaması",
 "question": "FIGO sınıflamasında Tip 0–2 myomlar uterin kaviteyle ilişkilerine göre nasıl tanımlanır?",
 "answer": "Tip 0: tamamen intrakaviter, saplı. Tip 1: submüköz, intramural kısmı <%50. Tip 2: submüköz, intramural kısmı ≥%50.",
-"image": "assets/sources/khd-p33-2.webp"
+"image": "assets/sources/khd-p33-b2.webp"
 },
 {
 "n": 1765,
@@ -885,19 +789,7 @@
 "sourceBox": "Myom ve gebelik",
 "question": "Gebelikte myomların kaynakta sayılan önemli komplikasyonları nelerdir?",
 "answer": "Ağrı ve dejenerasyon, düşük, erken doğum, malprezentasyon, plasenta dekolmanı ve postpartum atoni/kanama.",
-"image": "assets/sources/khd-p33-3.webp"
-},
-{
-"n": 1766,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 34,
-"bookPage": 32,
-"subject": "Myom ve Pelvik Kitleler",
-"sourceType": "Tablo",
-"sourceBox": "Fonksiyonel over kistleri",
-"question": "Kaynakta follikül kisti için en sık görülen fonksiyonel over kisti olmasının yanı sıra hangi özellikler verilmiştir?",
-"answer": "Ovulasyon olmaması veya rüptürün gerçekleşmemesi sonucu oluşur; genellikle birkaç santimetredir ve sıklıkla spontan geriler.",
-"image": "assets/sources/khd-p34-1.webp"
+"image": "assets/sources/khd-p33-b1.webp"
 },
 {
 "n": 1767,
@@ -910,18 +802,6 @@
 "question": "Kaynakta infertilite nasıl tanımlanmıştır; primer ve sekonder infertilite farkı nedir?",
 "answer": "Korunmasız düzenli cinsel ilişkiye rağmen gebelik elde edilememesidir. Primer infertilitede daha önce gebelik yoktur; sekonder infertilitede daha önce gebelik elde edilmiştir.",
 "image": "assets/sources/khd-p21-4.webp"
-},
-{
-"n": 1768,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 22,
-"bookPage": 20,
-"subject": "İnfertilite",
-"sourceType": "Tablo",
-"sourceBox": "İnfertilite araştırmasında temel testler",
-"question": "Kadın infertilitesi değerlendirmesinde kaynakta ovulasyon, over rezervi ve tubal faktör için hangi testler verilmiştir?",
-"answer": "Ovulasyon: midluteal serum progesteron, bazal vücut ısısı ve LH kiti. Over rezervi: 3. gün FSH/E2, AMH ve antral follikül sayımı. Tubal faktör: HSG, histerosalpingografi ve seçilmiş olgularda laparoskopi/kromotubasyon.",
-"image": "assets/sources/khd-p22-1.webp"
 },
 {
 "n": 1769,
@@ -945,7 +825,7 @@
 "sourceBox": "Spermiyogram terminolojisi",
 "question": "Azoospermi, oligozoospermi, astenozoospermi ve teratozoospermi neyi ifade eder?",
 "answer": "Azoospermi: ejakülattaki sperm yokluğu. Oligozoospermi: sperm sayısının azlığı. Astenozoospermi: motilitenin azalması. Teratozoospermi: anormal morfolojili sperm oranının artması.",
-"image": "assets/sources/khd-p22-3.webp"
+"image": "assets/sources/khd-p22-b1.webp"
 },
 {
 "n": 1771,
@@ -960,18 +840,6 @@
 "image": "assets/sources/khd-p22-4.webp"
 },
 {
-"n": 1772,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 23,
-"bookPage": 21,
-"subject": "İnfertilite",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "İnfertilite ve OHSS riski",
-"question": "Kaynakta ovulasyon indüksiyonu tedavisinde OHSS riskini artıran hastalık/özellikler nelerdir?",
-"answer": "PKOS, yüksek AMH, yüksek antral follikül sayısı, genç yaş, önceki OHSS öyküsü ve aşırı over yanıtı.",
-"image": "assets/sources/khd-p23-1.webp"
-},
-{
 "n": 1773,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 25,
@@ -982,18 +850,6 @@
 "question": "Kaynakta kombine oral kontraseptiflerin hangi jinekolojik ve onkolojik durumlarda koruyucu etkisi sayılmıştır?",
 "answer": "Endometriyum ve over kanseri riskinde azalma; dismenore, menoraji ve ovulasyon ağrısında azalma; bazı fonksiyonel over kistlerinde azalma.",
 "image": "assets/sources/khd-p25-1.webp"
-},
-{
-"n": 1774,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 25,
-"bookPage": 23,
-"subject": "Kontrasepsiyon",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Rahim içi araçlar",
-"question": "Bakırlı RİA ve levonorgestrel salan RİA'nın temel etki ve yan etki farkları kaynakta nasıl özetlenmiştir?",
-"answer": "Bakırlı RİA lokal inflamatuvar yanıtla sperm fonksiyonlarını bozar ve kanamayı artırabilir. Levonorgestrel RİA endometriyumu baskılar, kanama miktarını azaltır ve amenore yapabilir.",
-"image": "assets/sources/khd-p25-2.webp"
 },
 {
 "n": 1775,
@@ -1017,7 +873,7 @@
 "sourceBox": "KOK ve tromboz / metabolik etkiler",
 "question": "Kaynakta kombine oral kontraseptif kullanımının koagülasyon ve lipid profili üzerindeki etkileri nasıl belirtilmiştir?",
 "answer": "Koagülasyon faktörlerinde artış ve antitrombin düzeyinde azalma; total kolesterol/HDL artışı ve LDL azalması şeklinde etkiler listelenmiştir.",
-"image": "assets/sources/khd-p26-1.webp"
+"image": "assets/sources/khd-p26-b1.webp"
 },
 {
 "n": 1777,
@@ -1029,19 +885,7 @@
 "sourceBox": "KOK ve kanser ilişkisi",
 "question": "Kaynakta kombine oral kontraseptif kullanımının hangi kanser risklerini azalttığı belirtilmiştir?",
 "answer": "Endometriyum, over ve kolorektal kanser riskinde azalma belirtilmiştir.",
-"image": "assets/sources/khd-p26-2.webp"
-},
-{
-"n": 1778,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 27,
-"bookPage": 25,
-"subject": "Kontrasepsiyon",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Depo medroksiprogesteron asetat",
-"question": "Depo medroksiprogesteron asetat kullanımında kaynakta vurgulanan önemli yan etkiler nelerdir?",
-"answer": "Düzensiz kanama/amenore, kilo artışı ve kemik mineral yoğunluğunda azalma.",
-"image": "assets/sources/khd-p27-1.webp"
+"image": "assets/sources/khd-p26-b2.webp"
 },
 {
 "n": 1779,
@@ -1068,18 +912,6 @@
 "image": "assets/sources/khd-p29-1.webp"
 },
 {
-"n": 1781,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 29,
-"bookPage": 27,
-"subject": "Menopoz",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Vazomotor semptomlar",
-"question": "Kaynakta menopozal vazomotor semptomların tedavisi için hangi ajan grupları listelenmiştir?",
-"answer": "Hormon tedavisi; SSRI/SNRI; gabapentin; klonidin ve diğer nonhormonal seçenekler.",
-"image": "assets/sources/khd-p29-2.webp"
-},
-{
 "n": 1782,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 30,
@@ -1089,7 +921,7 @@
 "sourceBox": "Hormon replasman tedavisi",
 "question": "Kaynakta östrojenin kesinlikle kullanılmaması gereken başlıca durumlar nelerdir?",
 "answer": "Aktif veya geçirilmiş meme kanseri, östrojen bağımlı malignite, nedeni açıklanmamış vajinal kanama, aktif tromboembolik hastalık ve aktif ciddi karaciğer hastalığı.",
-"image": "assets/sources/khd-p30-1.webp"
+"image": "assets/sources/khd-p30-b1.webp"
 },
 {
 "n": 1783,
@@ -1104,18 +936,6 @@
 "image": "assets/sources/khd-p30-2.webp"
 },
 {
-"n": 1784,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 31,
-"bookPage": 29,
-"subject": "Menstrüel Siklus ve Ağrı",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Premenstrüel sendrom",
-"question": "PMS tanısı için kaynakta belirtilen temel zamanlama ve semptom özelliği nedir?",
-"answer": "Semptomlar luteal fazda ortaya çıkar, menstruasyonla geriler ve folliküler fazda belirgin şekilde azalır; işlevselliği etkileyen fiziksel/duygusal belirtiler bulunur.",
-"image": "assets/sources/khd-p31-4.webp"
-},
-{
 "n": 1785,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 36,
@@ -1125,19 +945,7 @@
 "sourceBox": "Trikomonas vajiniti",
 "question": "Aşırı köpüklü, pürülan ve kötü kokulu akıntı ile vajinal pH >5 olan hastada en olası tanı nedir?",
 "answer": "Trikomonas vajiniti.",
-"image": "assets/sources/khd-p36-1.webp"
-},
-{
-"n": 1786,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 36,
-"bookPage": 34,
-"subject": "Vajinit ve Pelvik Enfeksiyonlar",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Vajinitlerin ayırıcı tanısı",
-"question": "Bakteriyel vajinozis, kandidiyazis ve trikomoniyazis için kaynakta vurgulanan pH ve akıntı özellikleri nelerdir?",
-"answer": "Bakteriyel vajinozis: pH >4,5, homojen akıntı ve pozitif whiff testi. Kandidiyazis: yoğun kaşıntı ve peynirimsi akıntı, pH genellikle normal. Trikomoniyazis: köpüklü kötü kokulu akıntı, pH >5.",
-"image": "assets/sources/khd-p36-2.webp"
+"image": "assets/sources/khd-p36-b1.webp"
 },
 {
 "n": 1787,
@@ -1149,7 +957,7 @@
 "sourceBox": "Bakteriyel vajinozis",
 "question": "Bakteriyel vajinoziste kaynakta tanı için öne çıkarılan Amsel kriterleri nelerdir?",
 "answer": "Homojen vajinal akıntı, vajinal pH >4,5, pozitif whiff testi ve clue hücreleri. Kaynakta kültürün tanıda yeri olmadığı belirtilmiştir.",
-"image": "assets/sources/khd-p36-3.webp"
+"image": "assets/sources/khd-p36-b2.webp"
 },
 {
 "n": 1788,
@@ -1164,18 +972,6 @@
 "image": "assets/sources/khd-p36-4.webp"
 },
 {
-"n": 1789,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 35,
-"bookPage": 33,
-"subject": "Vajinit ve Pelvik Enfeksiyonlar",
-"sourceType": "Flash Back",
-"sourceBox": "PID için hastaneye yatış endikasyonları",
-"question": "Pelvik inflamatuvar hastalıkta kaynakta hastaneye yatırmayı gerektiren durumlar hangileridir?",
-"answer": "Gebelik, tuboovaryan apse, yüksek ateş/ağır hastalık, cerrahi acilin dışlanamaması, oral tedaviye uyumsuzluk veya tedaviye yanıtsızlık.",
-"image": "assets/sources/khd-p35-1.webp"
-},
-{
 "n": 1790,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 37,
@@ -1186,42 +982,6 @@
 "question": "Kaynakta genital ülserlerin en sık nedeni ve sifilizde primer lezyonun özelliği nasıl verilmiştir?",
 "answer": "Genital ülserlerin en sık nedeni genital herpes olarak belirtilmiştir. Primer sifiliz şankrı genellikle ağrısız ve sert tabanlıdır.",
 "image": "assets/sources/khd-p37-1.webp"
-},
-{
-"n": 1791,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 37,
-"bookPage": 35,
-"subject": "Vajinit ve Pelvik Enfeksiyonlar",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Genital enfeksiyonlar",
-"question": "Kaynakta gonore, klamidya ve sifiliz için öne çıkarılan tanısal/klinik ayrımlar nelerdir?",
-"answer": "Gonore ve klamidya mukopürülan servisit oluşturabilir. Sifilizde primer şankr ve evrelere göre sistemik bulgular dikkate alınır; tanıda serolojik testler kullanılır.",
-"image": "assets/sources/khd-p37-1.webp"
-},
-{
-"n": 1792,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 43,
-"bookPage": 41,
-"subject": "Jinekolojik Onkoloji",
-"sourceType": "Flash Back",
-"sourceBox": "HPV aşıları ve tipleri",
-"question": "Kaynakta yüksek riskli ve düşük riskli HPV tipleri hangi örneklerle ayrılmıştır?",
-"answer": "Yüksek riskli tipler arasında 16, 18, 31, 33, 35, 39, 45, 51, 52, 56, 58 ve 59; düşük riskli tipler arasında 6 ve 11 belirtilmiştir.",
-"image": "assets/sources/khd-p43-1.webp"
-},
-{
-"n": 1793,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 43,
-"bookPage": 41,
-"subject": "Jinekolojik Onkoloji",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Serviks kanseri taraması",
-"question": "Kaynakta serviks kanseri taraması için yaş gruplarına göre hangi temel yaklaşım önerilmiştir?",
-"answer": "21 yaş altında tarama yapılmaz; 21–29 yaşta sitoloji, 30–65 yaşta HPV DNA ve/veya sitoloji temelli tarama; 65 yaş üzerinde yeterli negatif tarama öyküsü varsa tarama sonlandırılabilir.",
-"image": "assets/sources/khd-p43-2.webp"
 },
 {
 "n": 1794,
@@ -1272,18 +1032,6 @@
 "image": "assets/sources/khd-p47-1.webp"
 },
 {
-"n": 1798,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 46,
-"bookPage": 44,
-"subject": "Jinekolojik Onkoloji",
-"sourceType": "Tablo",
-"sourceBox": "Endometriyum kanseri",
-"question": "Kaynakta Tip I ve Tip II endometriyum kanserleri hangi klinik-patolojik özelliklerle ayrılmıştır?",
-"answer": "Tip I genellikle östrojenle ilişkili, endometrioid tip ve daha iyi prognozludur. Tip II daha çok seröz/berrak hücreli, östrojen bağımsız ve daha agresif seyirlidir.",
-"image": "assets/sources/khd-p46-1.webp"
-},
-{
 "n": 1799,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 50,
@@ -1308,18 +1056,6 @@
 "image": "assets/sources/khd-p50-2.webp"
 },
 {
-"n": 1801,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 52,
-"bookPage": 50,
-"subject": "Jinekolojik Onkoloji",
-"sourceType": "Tablo",
-"sourceBox": "Germ hücreli over tümörleri",
-"question": "Germ hücreli over tümörlerinde kaynakta kullanılan temel tümör belirteçleri nasıl eşleştirilmiştir?",
-"answer": "Disgerminom: LDH ve bazen PLAP; yolk sac tümörü: AFP; koryokarsinom: β-hCG; embriyonel karsinom: AFP ve β-hCG; miks germ hücreli tümörlerde bileşene göre belirteçler.",
-"image": "assets/sources/khd-p52-1.webp"
-},
-{
 "n": 1802,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 53,
@@ -1330,18 +1066,6 @@
 "question": "Granüloza hücreli tümör hangi hormonla ilişkilendirilmiş ve hangi endometriyal değişikliklere yol açabilir?",
 "answer": "Östrojen salgılayabilir; endometriyal hiperplazi ve endometriyum kanseri riskini artırabilir.",
 "image": "assets/sources/khd-p53-1.webp"
-},
-{
-"n": 1803,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 55,
-"bookPage": 53,
-"subject": "Gestasyonel Trofoblastik Hastalıklar",
-"sourceType": "Tablo",
-"sourceBox": "Komplet ve parsiyel mol karşılaştırması",
-"question": "Komplet ve parsiyel mol gebeliği kaynakta karyotip ve fetal doku varlığı bakımından nasıl karşılaştırılmıştır?",
-"answer": "Komplet molde genellikle diploid paternal kökenli genetik yapı vardır ve fetal doku görülmez. Parsiyel molde sıklıkla triploidi bulunur ve fetal/embriyonik doku görülebilir.",
-"image": "assets/sources/khd-p55-1.webp"
 },
 {
 "n": 1804,
@@ -1356,30 +1080,6 @@
 "image": "assets/sources/khd-p55-2.webp"
 },
 {
-"n": 1805,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 56,
-"bookPage": 54,
-"subject": "Gestasyonel Trofoblastik Hastalıklar",
-"sourceType": "Tablo",
-"sourceBox": "GTN risk skoru",
-"question": "Gestasyonel trofoblastik neoplazide kaynakta tedavi seçimi için hangi risk değerlendirmesi kullanılmıştır?",
-"answer": "FIGO evrelemesi ile WHO/FIGO prognostik risk skoru kullanılır; skor tedavi yoğunluğunu ve tek ajan/çoklu ajan kemoterapi yaklaşımını belirlemede yardımcıdır.",
-"image": "assets/sources/khd-p56-1.webp"
-},
-{
-"n": 1806,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 58,
-"bookPage": 56,
-"subject": "Plasenta ve Fetal Gelişim",
-"sourceType": "Flash Back",
-"sourceBox": "İmplantasyon sırasındaki gebelik",
-"question": "Döllenmeden sonra morula ve blastokist hangi zamanlarda oluşur; implantasyon hangi aşamada gerçekleşir?",
-"answer": "Morula yaklaşık 3–4. günde oluşur; blastokist uterusa ulaşan ilk canlı yapı olarak 6–7. günde görülür. İmplantasyon blastokist aşamasında başlar.",
-"image": "assets/sources/khd-p58-1.webp"
-},
-{
 "n": 1807,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 58,
@@ -1389,7 +1089,7 @@
 "sourceBox": "İmplantasyon sırasında anne-fetus bağlantısı",
 "question": "Endometriyumda blastokist implantasyonu sırasında kaynakta hangi sinyaller ve yapılar vurgulanmıştır?",
 "answer": "Endometriyumda lösemi inhibitör faktör (LIF), koloni uyarıcı faktörler ve follistatin gibi sinyaller; desidua bazalis, kapsülaris ve parietalis ayrımı vurgulanmıştır.",
-"image": "assets/sources/khd-p58-2.webp"
+"image": "assets/sources/khd-p58-b1.webp"
 },
 {
 "n": 1808,
@@ -1428,18 +1128,6 @@
 "image": "assets/sources/khd-p59-2.webp"
 },
 {
-"n": 1811,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 61,
-"bookPage": 59,
-"subject": "Abortuslar ve Gebelik Kaybı",
-"sourceType": "Tablo",
-"sourceBox": "Abortus tipleri",
-"question": "Missed, inkomplet ve komplet abortus kaynakta nasıl ayırt edilmiştir?",
-"answer": "Missed abortus: fetal ölüm vardır, ürünler uterusta kalır. İnkomplet abortus: gebelik ürünlerinin bir kısmı atılmıştır. Komplet abortus: tüm gebelik ürünleri uterin kavite dışına atılmıştır.",
-"image": "assets/sources/khd-p61-1.webp"
-},
-{
 "n": 1812,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 61,
@@ -1461,7 +1149,7 @@
 "sourceBox": "Gebelikte anti-fosfolipid antikorların yol açtığı durumlar",
 "question": "Anti-fosfolipid antikor sendromunda kaynakta gebelikle ilişkili başlıca klinik sonuçlar nelerdir?",
 "answer": "Tekrarlayan gebelik kaybı, erken/geç fetal kayıp, preterm doğum, preeklampsi ve plasental yetmezlik.",
-"image": "assets/sources/khd-p62-1.webp"
+"image": "assets/sources/khd-p62-b1.webp"
 },
 {
 "n": 1814,
@@ -1474,18 +1162,6 @@
 "question": "Ektopik gebelik için kaynakta en yüksek risk artışıyla ilişkilendirilen öykü hangisidir?",
 "answer": "Önceki ektopik gebelik öyküsü; ayrıca tubal cerrahi, geçirilmiş PID/klamidya ve sigara kullanımı risk faktörleri arasında listelenmiştir.",
 "image": "assets/sources/khd-p61-3.webp"
-},
-{
-"n": 1815,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 64,
-"bookPage": 62,
-"subject": "Ektopik Gebelik",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Ektopik gebelik tanısı",
-"question": "Ektopik gebelik şüphesinde kaynakta β-hCG ve transvajinal USG ile ilgili hangi yaklaşım vurgulanmıştır?",
-"answer": "Seri β-hCG ölçümleri ve transvajinal ultrasonografi birlikte değerlendirilir; β-hCG düzeyi ile intrauterin gebelik kesesinin görülmesi beklenen eşik ilişkilendirilir.",
-"image": "assets/sources/khd-p64-1.webp"
 },
 {
 "n": 1816,
@@ -1509,7 +1185,7 @@
 "sourceBox": "Ektopik gebelikte Rh yaklaşımı",
 "question": "Ektopik gebelikte Rh negatif hastaya ilişkin kaynakta hangi önlem vurgulanmıştır?",
 "answer": "Rh negatif ve duyarlanmamış hastaya anti-D immün globulin uygulanması.",
-"image": "assets/sources/khd-p64-3.webp"
+"image": "assets/sources/khd-p64-b1.webp"
 },
 {
 "n": 1818,
@@ -1533,7 +1209,7 @@
 "sourceBox": "NIPT yanlış sonuçları",
 "question": "Non-invaziv prenatal testte yanlış negatifliğe ve yanlış pozitifliğe neden olabilen durumlar kaynakta nasıl ayrılmıştır?",
 "answer": "Yanlış negatif: düşük fetal fraksiyon, maternal obezite, DMAH ve sınırlı plasental mozaizm. Yanlış pozitif: sınırlı plasental mozaizm, anöploid fetüs kaybıyla çoğul gebelik, maternal aneuploidi/mozaizm, maternal malignite ve B12 eksikliği.",
-"image": "assets/sources/khd-p73-1.webp"
+"image": "assets/sources/khd-p73-b1.webp"
 },
 {
 "n": 1820,
@@ -1557,7 +1233,7 @@
 "sourceBox": "AFP düzeyini değiştiren durumlar",
 "question": "Maternal serum AFP yüksekliği ve düşüklüğü kaynakta hangi durumlarla ilişkilendirilmiştir?",
 "answer": "AFP yüksekliği: nöral tüp defekti, karın duvarı defekti, çoğul gebelik ve gebelik haftasının yanlış hesaplanması. AFP düşüklüğü: özellikle trizomi 21 ve 18 ile ilişkilendirilmiştir.",
-"image": "assets/sources/khd-p73-2.webp"
+"image": "assets/sources/khd-p73-b2.webp"
 },
 {
 "n": 1822,
@@ -1569,7 +1245,7 @@
 "sourceBox": "Doppler ultrasonografi",
 "question": "Kaynakta fetal ve plasental dolaşımı değerlendiren Doppler damarları hangi durumlarla eşleştirilmiştir?",
 "answer": "Umbilikal arter: İUGG değerlendirmesi. Orta serebral arter: fetal anemi. Duktus venosus: kardiyak fonksiyon. Uterin arter: plasental dolaşım.",
-"image": "assets/sources/khd-p76-1.webp"
+"image": "assets/sources/khd-p76-b1.webp"
 },
 {
 "n": 1823,
@@ -1582,18 +1258,6 @@
 "question": "NST'de reaktif sonuç için kaynakta temel kriter nedir?",
 "answer": "Gebelik haftasına uygun sürede yeterli akselerasyonların görülmesi; kaynakta 32. haftadan sonra 20 dakikada en az iki adet 15×15 akselerasyon kriteri verilir.",
 "image": "assets/sources/khd-p75-1.webp"
-},
-{
-"n": 1824,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 77,
-"bookPage": 75,
-"subject": "Fetal İzlem ve Doppler",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Fetal kalp atım hızı değişiklikleri",
-"question": "Geç deselerasyonlar kaynakta hangi patofizyolojik durumla ilişkilendirilmiştir?",
-"answer": "Uteroplasental yetmezlik ve fetal hipoksiyle ilişkilendirilmiştir.",
-"image": "assets/sources/khd-p77-1.webp"
 },
 {
 "n": 1825,
@@ -1632,18 +1296,6 @@
 "image": "assets/sources/khd-p78-2.webp"
 },
 {
-"n": 1828,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 82,
-"bookPage": 80,
-"subject": "Doğum Eylemi ve Mekanik",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Omuz distosisi",
-"question": "Omuz distosisinde kaynakta ilk basamak manevra ve ardından kullanılan manevralar hangileridir?",
-"answer": "McRoberts manevrası ve suprapubik bası; gerektiğinde Woods, Rubin ve posterior kolun çıkarılması gibi manevralar.",
-"image": "assets/sources/khd-p82-1.webp"
-},
-{
 "n": 1829,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 81,
@@ -1653,7 +1305,7 @@
 "sourceBox": "Uterin rüptür",
 "question": "Doğum eyleminde ağrıların birden ortadan kalkması, fetal kalp atımlarının bozulması ve vajinal kanama hangi tanıyı düşündürür?",
 "answer": "Uterin rüptür.",
-"image": "assets/sources/khd-p81-1.webp"
+"image": "assets/sources/khd-p81-b1.webp"
 },
 {
 "n": 1830,
@@ -1665,7 +1317,7 @@
 "sourceBox": "Amniyon sıvı embolisi",
 "question": "Postpartum hastada kanamayla açıklanamayan dispne, hipotansiyon ve DIC gelişmesi hangi tanıyı düşündürür?",
 "answer": "Amniyon sıvı embolisi.",
-"image": "assets/sources/khd-p82-2.webp"
+"image": "assets/sources/khd-p82-b1.webp"
 },
 {
 "n": 1831,
@@ -1677,7 +1329,7 @@
 "sourceBox": "Medikal tedavide kullanılan uterotonikler",
 "question": "Kaynakta doğum sonrası kanamada kullanılan başlıca uterotonikler ve önemli kontrendikasyonları nelerdir?",
 "answer": "Oksitosin hızlı infüzyonu hipotansiyonda; metilergonovin hipertansiyonda kontrendikedir. Prostaglandin F2α (karboprost), E1 (misoprostol) ve E2 (dinoproston) diğer ajanlar arasında sayılmıştır.",
-"image": "assets/sources/khd-p81-2.webp"
+"image": "assets/sources/khd-p81-b2.webp"
 },
 {
 "n": 1832,
@@ -1689,7 +1341,7 @@
 "sourceBox": "Oksitosin",
 "question": "Oksitosinin kaynakta belirtilen etkileri ve önemli yan etkileri nelerdir?",
 "answer": "Uterin kontraksiyonları artırır; kaynakta su retansiyonu/hiponatremi ve hipotansiyon gibi yan etkiler vurgulanmıştır.",
-"image": "assets/sources/khd-p85-1.webp"
+"image": "assets/sources/khd-p85-b1.webp"
 },
 {
 "n": 1833,
@@ -1701,7 +1353,7 @@
 "sourceBox": "Emzirme ve ilaçlar",
 "question": "Kaynakta emzirme döneminde kontrendike/kaçınılması gereken ilaç gruplarına hangi örnekler verilmiştir?",
 "answer": "Kaynak kutusunda kemoterapötikler, bazı antiepileptikler, radyoaktif iyot ve seçilmiş diğer ilaçlar listelenmiştir; ilaç bazında karar verilmesi gerektiği vurgulanır.",
-"image": "assets/sources/khd-p87-1.webp"
+"image": "assets/sources/khd-p87-b1.webp"
 },
 {
 "n": 1834,
@@ -1725,7 +1377,7 @@
 "sourceBox": "Koryoamniyonit",
 "question": "Doğum eyleminde ateş, maternal/fetal taşikardi ve uterin hassasiyet gelişmesi hangi tanıyı düşündürür?",
 "answer": "Koryoamniyonit (intraamniyotik enfeksiyon).",
-"image": "assets/sources/khd-p90-1.webp"
+"image": "assets/sources/khd-p90-b1.webp"
 },
 {
 "n": 1836,
@@ -1737,19 +1389,7 @@
 "sourceBox": "Koryoamniyonit tanı kriterleri",
 "question": "Kaynakta koryoamniyonit için belirtilen klinik tanı bulguları nelerdir?",
 "answer": "Maternal ateş; uterin hassasiyet; kötü kokulu amniyon sıvısı; maternal/fetal taşikardi ve laboratuvar inflamasyon bulguları. Kaynakta amniyon sıvısında lökosit, CRP ve IL-6 artışı da belirtilmiştir.",
-"image": "assets/sources/khd-p90-1.webp"
-},
-{
-"n": 1837,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 90,
-"bookPage": 88,
-"subject": "Preterm Eylem ve PPROM",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Erken membran rüptürü",
-"question": "PPROM'da kaynakta doğum zamanlaması ve antenatal kortikosteroid yaklaşımı nasıl özetlenmiştir?",
-"answer": "Gebelik haftası ve maternal-fetal durumla uyumlu izlem yapılır; 24–34. haftalarda doğum bekleniyorsa fetal akciğer maturasyonu için kortikosteroid uygulanması kaynakta vurgulanmıştır.",
-"image": "assets/sources/khd-p90-2.webp"
+"image": "assets/sources/khd-p90-b1.webp"
 },
 {
 "n": 1838,
@@ -1824,18 +1464,6 @@
 "image": "assets/sources/khd-p100-2.webp"
 },
 {
-"n": 1844,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 101,
-"bookPage": 99,
-"subject": "Gebelikte Sistemik Hastalıklar",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Gebelikte hiperemezis",
-"question": "Gebelikte hiperemezis gravidarum tedavisinde kaynakta ilk basamak destek yaklaşımı nedir?",
-"answer": "Sıvı-elektrolit desteği ve antiemetik tedavi; tiamin eksikliği riskine dikkat edilmesi kaynakta vurgulanmıştır.",
-"image": "assets/sources/khd-p101-1.webp"
-},
-{
 "n": 1845,
 "course": "Kadın Hastalıkları ve Doğum",
 "page": 101,
@@ -1846,17 +1474,5 @@
 "question": "Gebelikte venöz tromboemboli riskini artıran kaynakta sayılan başlıca faktörler nelerdir?",
 "answer": "Önceki VTE, trombofili, immobilizasyon, obezite, ileri maternal yaş, sezaryen, enfeksiyon ve postpartum dönem.",
 "image": "assets/sources/khd-p101-2.webp"
-},
-{
-"n": 1846,
-"course": "Kadın Hastalıkları ve Doğum",
-"page": 101,
-"bookPage": 99,
-"subject": "Gebelikte Sistemik Hastalıklar",
-"sourceType": "Bilgi kutusu",
-"sourceBox": "Gebelikte astım",
-"question": "Kaynakta astım gebelikte nasıl sınıflandırılmış ve tedavi sürdürülmesi konusunda hangi yaklaşım vurgulanmıştır?",
-"answer": "Astım gebelikte sık görülen solunum yolu hastalıklarından biridir; maternal hipoksi fetal oksijenlenmeyi etkileyebileceğinden kontrolün sürdürülmesi ve gerekli inhaler tedavinin kesilmemesi vurgulanır.",
-"image": "assets/sources/khd-p101-3.webp"
 }
 ]
