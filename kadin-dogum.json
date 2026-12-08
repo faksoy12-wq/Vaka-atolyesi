@@ -7,9 +7,9 @@
 "subject": "Jinekolojik Anatomi ve Cerrahi",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Önemli anatomik oluşumlar · Burch ve sakrospinöz fiksasyon",
-"question": "Stres üriner inkontinans için Burch operasyonunda hangi ligament kullanılır?",
-"answer": "Cooper (pektineal) ligament.",
-"image": "assets/sources/khd-p5-b1.webp"
+"question": "Stres üriner inkontinanslı olgularda paraüretral dokuları asmak için yapılan BURCH operasyonunda kullanılan ligament hangisidir?",
+"answer": "Cooper (Pektineal) ligament.",
+"image": "assets/sources/khd-p5-c1.webp"
 },
 {
 "n": 1693,
@@ -19,9 +19,9 @@
 "subject": "Jinekolojik Anatomi ve Cerrahi",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Önemli anatomik oluşumlar · Sakrospinöz ligament fiksasyonu",
-"question": "Vajinal cuff için sakrospinöz ligament fiksasyonunda fazla kanama olursa hangi damar yaralanmış olabilir?",
-"answer": "A. glutealis inferior.",
-"image": "assets/sources/khd-p5-b1.webp"
+"question": "Vajinal cuff suspansiyonu için yapılan sakrospinöz ligament fiksasyonunda beklenenden fazla kanama olması durumunda zedelenen damar hangisidir?",
+"answer": "A. Glutealis İnferior.",
+"image": "assets/sources/khd-p5-c1.webp"
 },
 {
 "n": 1694,
@@ -31,9 +31,9 @@
 "subject": "Jinekolojik Anatomi ve Cerrahi",
 "sourceType": "Flash Back",
 "sourceBox": "M. levator ani",
-"question": "M. levator ani'nin kaynakta sayılan temel görevleri nelerdir?",
-"answer": "Pelvik relaksasyondan korur; miksiyon ve defekasyona yardım eder; doğumda fetal başa destek olur. Vajinal doğumda hasarlanması pelvik organ prolapsusuyla ilişkilendirilmiştir.",
-"image": "assets/sources/khd-p3-b1.webp"
+"question": "M. levator ani'nin görevleri nelerdir?",
+"answer": "Pelvik relaksasyondan korunma; miksiyon ve defekasyona yardımcı olma; doğum sırasında fetal başa destek olma. Vajinal doğumlarda hasarlanması durumunda pelvik organ prolapsusu sık olarak izlenmektedir.",
+"image": "assets/sources/khd-p3-c1.webp"
 },
 {
 "n": 1705,
@@ -43,9 +43,9 @@
 "subject": "Jinekolojik Anatomi ve Cerrahi",
 "sourceType": "Flash Back",
 "sourceBox": "Tuba uterina",
-"question": "Tuba uterinanın overden uterusa doğru bölümleri hangi sırayla dizilir?",
-"answer": "İnfundibulum → ampulla → istmus → interstisyel bölüm. İnterstisyel kısım en dar ve uterus duvarı içindeki kısımdır.",
-"image": "assets/sources/khd-p4-b1.webp"
+"question": "Tuba uterinanın overden uterusa doğru olan bölümlerinin sıralanışı nasıldır?",
+"answer": "İnfindibulum – Ampulla – İstmus – İntertisyel.",
+"image": "assets/sources/khd-p4-c1.webp"
 },
 {
 "n": 1707,
@@ -55,9 +55,9 @@
 "subject": "Jinekolojik Anatomi ve Cerrahi",
 "sourceType": "Bilgi kutusu",
 "sourceBox": "Üreterin yaralanabileceği anatomik noktalar",
-"question": "Jinekolojik cerrahide üreterin yaralanabileceği dört kritik lokalizasyon hangileridir?",
-"answer": "İnfundibulopelvik ligament düzeyi; uterosakral ligamentin lateralinde pelvis yan duvarı; kardinal ligament içinde uterin arterin altından geçtiği nokta; mesaneye girdiği ön-üst vajen seviyesi. Histerektomide en sık yaralanma uterin arter hizasında belirtilmiştir.",
-"image": "assets/sources/khd-p5-b2.webp"
+"question": "Histerektomi sırasında üreterin en sık zedelenebileceği lokalizasyon neresidir?",
+"answer": "Uterin arter hizası.",
+"image": "assets/sources/khd-p5-c2.webp"
 },
 {
 "n": 1713,
@@ -67,9 +67,9 @@
 "subject": "Jinekolojik Anatomi ve Cerrahi",
 "sourceType": "Flash Back",
 "sourceBox": "Laparoskopide trokar yaralanmaları",
-"question": "Laparoskopide umblikal ana trokar ve lateral trokar girişlerinde kaynakta hangi damar ve sinir yaralanmaları vurgulanmıştır?",
-"answer": "Umblikal ana trokar girişinde sağ ana iliak arter ve aort; lateral trokar girişinde a. epigastrica inferior; lateral trokar sırasında iliohipogastrik ve ilioinguinal sinirler.",
-"image": "assets/sources/khd-p7-b1.webp"
+"question": "Laparoskopide trokar girişleri sırasında en sık zedelenen yapılar nelerdir?",
+"answer": "Umblikal porttan ana trokar girişi esnasında en sık zedelenen büyük damarlar: sağ ana iliak arter ve aort. Lateral trokarların girişi esnasında en sık zedelenen arter: A. epigastrika inferior (eksternal iliak arterin dalı); en sık zedelenen sinir: İliohipogastrik sinir, İlioinguinal sinir.",
+"image": "assets/sources/khd-p7-c1.webp"
 },
 {
 "n": 1723,
@@ -79,9 +79,9 @@
 "subject": "Üreme Fizyolojisi",
 "sourceType": "Flash Back",
 "sourceBox": "Östrojenin karaciğer üzerine etkileri",
-"question": "Östrojenin karaciğerde sentezini artırdığı protein ve lipid parametreleri nelerdir?",
-"answer": "SHBG, transkortin, tiroksin bağlayıcı globülin, anjiyotensinojen, pıhtılaşma faktörleri ve trigliseridleri artırır; antitrombin yapımını azaltır. Total kolesterol ve HDL artar, LDL azalır.",
-"image": "assets/sources/khd-p9-b1.webp"
+"question": "Östrojenin karaciğer üzerine etkileri nelerdir?",
+"answer": "SHBG sentezini arttırır; transkortin ve tiroksin bağlayıcı globülin sentezini arttırır; anjiyotensinojeni arttırır; pıhtılaşma faktör yapımını arttırır (F II, VII, VIII, IX ve X); antitrombin yapımını azaltır; trigliseridleri arttırır; total kolesterol ve HDL'yi arttırır, LDL'yi azaltır; safra tuzu konsantrasyonunu arttırarak safra taşı oluşumunu (kolesterol taşları) kolaylaştırır.",
+"image": "assets/sources/khd-p9-c1.webp"
 },
 {
 "n": 1728,
@@ -91,9 +91,9 @@
 "subject": "Üreme Fizyolojisi",
 "sourceType": "Tablo",
 "sourceBox": "Gametogenez",
-"question": "Oogenezde mayoz bölünmeler hangi aşamalarda tamamlanır?",
-"answer": "Primer oosit doğumdan önce profaz I'de duraklar; ovulasyon öncesinde mayoz I tamamlanır ve sekonder oosit oluşur. Sekonder oosit mayoz II'de metafazda durur; döllenme olursa mayoz II tamamlanır.",
-"image": "assets/sources/khd-p10-b1.webp"
+"question": "Primer oositin ve sekonder oositin oogenezde durakladığı evreler nelerdir?",
+"answer": "Primer oosit: 1. mayozun profazının diploten evresi. Sekonder oosit: 2. mayozun metafazı.",
+"image": "assets/sources/khd-p10-c1.webp"
 },
 {
 "n": 1729,
@@ -103,9 +103,9 @@
 "subject": "Üreme Fizyolojisi",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Uterin anomaliler",
-"question": "Vajinal muayenede iki ayrı serviks ve USG'de iki ayrı uterus-tuba görünümü hangi uterin anomaliyi düşündürür?",
-"answer": "Uterus didelfis.",
-"image": "assets/sources/khd-p11-b1.webp"
+"question": "Vajinal muayenede iki ayrı serviks görünümü, ultrasonografide iki ayrı uterus ve tuba görünümü durumunda düşünülmesi gereken uterin anomali nedir?",
+"answer": "Uterin didelfis.",
+"image": "assets/sources/khd-p11-c1.webp"
 },
 {
 "n": 1732,
@@ -115,9 +115,9 @@
 "subject": "Puberte ve Cinsiyet Gelişimi",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Hipergonadotropik primer amenore · Turner",
-"question": "Kısa boy, ayrık meme başları, düşük saç çizgisi ve hipergonadotropik primer amenore hangi sendromu düşündürür?",
-"answer": "Turner sendromu.",
-"image": "assets/sources/khd-p13-b1.webp"
+"question": "Hipergonadotropik primer amenore, kısa boy, birbirinden ayrık göğüsler ve düşük saç çizgisi varlığında en olası tanı nedir?",
+"answer": "Turner Sendromu.",
+"image": "assets/sources/khd-p13-c1.webp"
 },
 {
 "n": 1733,
@@ -127,9 +127,9 @@
 "subject": "Puberte ve Cinsiyet Gelişimi",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Hipergonadotropik primer amenore · Swyer",
-"question": "Normal boyda, 46,XY karyotipli, hipergonadotropik primer amenoreli bir hastada hangi gonadal disgenez düşünülür?",
-"answer": "Swyer sendromu (46,XY saf gonadal disgenezisi).",
-"image": "assets/sources/khd-p13-b1.webp"
+"question": "Hipergonadotropik primer amenore, normal boy, ekzojen hormonla kanama var, karyotip 46,XY ise en olası tanı nedir?",
+"answer": "Swyer Sendromu.",
+"image": "assets/sources/khd-p13-c1.webp"
 },
 {
 "n": 1734,
@@ -139,9 +139,9 @@
 "subject": "Puberte ve Cinsiyet Gelişimi",
 "sourceType": "Bilgi kutusu",
 "sourceBox": "Gonadektomi gereken cinsiyet gelişim bozuklukları",
-"question": "Kaynakta gonadektomi yapılması gereken üç cinsiyet gelişim bozukluğu ve zamanlamaları nasıl verilmiştir?",
-"answer": "46,XY saf gonadal disgenezisi (Swyer) ve 45,XO/46,XY mozaik Turner'da tanı konur konmaz; 5α-redüktaz eksikliği ve testiküler feminizasyonda kaynakta belirtilen özel zamanlama dikkate alınarak gonadektomi planlanır. Bu son iki tabloda notta pubertal gelişim tamamlandıktan sonra karar vurgulanmıştır.",
-"image": "assets/sources/khd-p13-b2.webp"
+"question": "Gonadektomi yapılması gereken cinsiyet gelişim bozuklukları ve gonadektomi zamanları nelerdir?",
+"answer": "46 XY saf gonadal disgenezi (Swyer): tanı konar konmaz. 45X0/46XY mozaik Turner: tanı konar konmaz. 5 alfa redüktaz eksikliği: tanı konar konmaz. Testiküler feminizasyon: pubertal gelişim tamamlandığında.",
+"image": "assets/sources/khd-p13-c2.webp"
 },
 {
 "n": 1735,
@@ -151,9 +151,9 @@
 "subject": "Puberte ve Cinsiyet Gelişimi",
 "sourceType": "Tipik Vaka",
 "sourceBox": "GnRH bağımsız puberte prekoks",
-"question": "Çocukta puberte prekoks bulguları, kemikte poliostotik fibröz displazi ve ciltte café-au-lait lekeleri varsa en olası tanı nedir?",
-"answer": "McCune–Albright sendromu.",
-"image": "assets/sources/khd-p14-b1.webp"
+"question": "GnRH bağımsız puberte prekoks bulguları, kemikte polyostatik fibröz displazi ve ciltte cafe-au-lait lekeleri varlığında en olası tanı nedir?",
+"answer": "McCune Albright Sendromu.",
+"image": "assets/sources/khd-p14-c1.webp"
 },
 {
 "n": 1738,
@@ -163,9 +163,9 @@
 "subject": "Puberte ve Cinsiyet Gelişimi",
 "sourceType": "Bilgi kutusu",
 "sourceBox": "AMH ve over rezervi",
-"question": "Anti-Müllerian hormonun kaynaktaki temel klinik kullanım alanı nedir?",
-"answer": "Over rezervini değerlendirmede kullanılır; salınımı primordial folliküllerde çok az, preantral ve küçük antral folliküllerde yüksektir ve gonadotropinlerden bağımsızdır.",
-"image": "assets/sources/khd-p15-b1.webp"
+"question": "Antimüllerian hormon (AMH) hangi amaçla kullanılır?",
+"answer": "Over rezervinin belirlenmesinde kullanılır.",
+"image": "assets/sources/khd-p15-c1.webp"
 },
 {
 "n": 1740,
@@ -175,9 +175,9 @@
 "subject": "Amenore",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Hipogonadotropik amenore · Sheehan",
-"question": "Doğum sonrası hipovolemik şok, laktasyonun başlamaması ve amenore birlikteliği hangi tanıyı düşündürür?",
-"answer": "Sheehan sendromu (akut hipofizer nekroz).",
-"image": "assets/sources/khd-p17-b1.webp"
+"question": "Postpartum kanama sonrası hipovolemik şok öyküsü, doğum sonrası laktasyonun olmaması ve amenore durumunda en olası tanı nedir?",
+"answer": "Sheehan Sendromu (Akut hipofizer nekroz).",
+"image": "assets/sources/khd-p17-c1.webp"
 },
 {
 "n": 1741,
@@ -187,9 +187,9 @@
 "subject": "Amenore",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Normogonadotropik amenore · Müllerian agenezi",
-"question": "46,XX karyotipli, overleri bulunan ancak uterus ve vajen üst kısmı olmayan, kör vajen saptanan primer amenoreli hastada en olası tanı nedir?",
-"answer": "Müllerian agenezi / Mayer–Rokitansky–Küster–Hauser (MRKH) sendromu.",
-"image": "assets/sources/khd-p17-b2.webp"
+"question": "Primer amenore şikayeti, karyotip 46,XX, gonad yapısı over olan ancak tuba, uterus ve vajen üst kısmı bulunmayan, vajinal muayenede kör vajen saptanan, fizik muayenede meme gelişi ve pubik kıllanması normal olan hastada en olası tanı nedir?",
+"answer": "RKHM Sendromu (Müllerian agenezi).",
+"image": "assets/sources/khd-p17-c2.webp"
 },
 {
 "n": 1742,
@@ -199,9 +199,9 @@
 "subject": "Amenore",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Endometriyal hasar sonrası amenore",
-"question": "Kürtaj, sezaryen veya miyomektomi sonrası bazal endometriyum hasarıyla hipomenore/amenore gelişmesi hangi sendromu düşündürür?",
-"answer": "Asherman sendromu.",
-"image": "assets/sources/khd-p17-b3.webp"
+"question": "Endometriyal küretaj, sezaryen, miyomektomi operasyonları sonrası bazal endometriyumun zarar görmesi ve hipomenore veya amenore durumunda en olası tanı nedir?",
+"answer": "Asherman Sendromu.",
+"image": "assets/sources/khd-p17-c3.webp"
 },
 {
 "n": 1743,
@@ -211,9 +211,9 @@
 "subject": "Amenore",
 "sourceType": "Bilgi kutusu",
 "sourceBox": "Amenore sınıflaması",
-"question": "Kaynakta FSH düzeyine göre amenore grupları nasıl ayrılmıştır?",
-"answer": "Hipergonadotropik: FSH >20 IU/mL; normogonadotropik: 5–20 IU/mL; hipogonadotropik: <5 IU/mL.",
-"image": "assets/sources/khd-p17-b4.webp"
+"question": "Normogonadotropik amenorede FSH düzeyi kaç IU/mL arasındadır?",
+"answer": "FSH 5-20 IU/mL arası.",
+"image": "assets/sources/khd-p17-c4.webp"
 },
 {
 "n": 1744,
@@ -223,9 +223,9 @@
 "subject": "Amenore",
 "sourceType": "Flash Back",
 "sourceBox": "Normogonadotropik amenore",
-"question": "Kaynakta normogonadotropik amenorenin başlıca nedenleri hangileridir?",
-"answer": "Müllerian agenezi, servikovajinal septum/atresiler, serviks-vajen yokluğu ve RKHM sendromu gibi anatomik nedenler; ayrıca gebelik ve bazı endokrin nedenler ayırıcı tanıda değerlendirilir.",
-"image": "assets/sources/khd-p17-b2.webp"
+"question": "Normogonadotropik amenorenin (FSH 5-20 IU/mL arası) nedenleri nelerdir?",
+"answer": "1. Müllerian anomaliler (a. İmperfore himen, b. Transvers vajinal septa, c. Serviks veya vajen yokluğu, d. RKMH sendromu); 2. Asherman sendromu; 3. Endometriyum yokluğu; 4. Komplet androjen insensitivitesi sendromu.",
+"image": "assets/sources/khd-p17-c4.webp"
 },
 {
 "n": 1745,
@@ -235,9 +235,9 @@
 "subject": "Amenore",
 "sourceType": "Flash Back",
 "sourceBox": "Hipogonadotropik amenore nedenleri",
-"question": "Hipogonadotropik amenore nedenleri kaynakta hangi ana gruplar altında toplanmıştır?",
-"answer": "Fizyolojik/konstitüsyonel gecikme; Kallmann sendromu; SSS tümörleri (özellikle kraniofaringioma); hipofizer lezyonlar; anoreksiya, malnütrisyon, stres/aşırı egzersiz; hiperprolaktinemi ve hipotiroidi.",
-"image": "assets/sources/khd-p17-b5.webp"
+"question": "Hipogonadotropik amenorenin (FSH < 5 IU/mL) nedenleri nelerdir?",
+"answer": "1. Fizyolojik (konstitüsyonel) gecikme (en sık); 2. Kallmann sendromu; 3. SSS tümörleri (en sık kraniofarinjioma); 4. Hipofizer lezyonlar (boş sella sendromu, Sheehan sendromu ve hipofizer apopleksi, enfeksiyonlar (tüberküloz, sarkoidoz), Hand Schüller Christian hastalığı, diyabetik vaskülit, orak hücreli anemi, pitüiter adenomlar, pitüiter hipoplazi); 5. Hipotalamik GnRH salınımının bozulması (anoreksia nervosa, bulumia, malnutrisyon; stress, aşırı egzersiz; hiperprolaktinemi; hipotiroidi; Cushing sendromu; kronik hastalıklar, neoplazi, malabsorbsiyon, marihuana kullanımı; obezite); 6. GnRH reseptör mutasyonu; 7. FSH eksikliği.",
+"image": "assets/sources/khd-p17-c5.webp"
 },
 {
 "n": 1747,
@@ -247,9 +247,9 @@
 "subject": "Anormal Uterin Kanama",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Anormal uterin kanama",
-"question": "45 yaş ve üzerindeki anormal uterin kanamalı hastada kaynakta özellikle hangi tanısal işlem vurgulanmıştır?",
-"answer": "Endometriyal örnekleme / biyopsi.",
-"image": "assets/sources/khd-p19-b1.webp"
+"question": "Anormal uterin kanaması olan 45 yaş ve üzerindeki kadınlar, kronik anovulasyonu olanlar, obez kadınlar, tamoksifen kullananlar veya endometriyum kanseri için diğer risk faktörü olan kadınlarda ilk yapılması gereken nedir?",
+"answer": "Endometriyal örnekleme.",
+"image": "assets/sources/khd-p19-c1.webp"
 },
 {
 "n": 1749,
@@ -259,9 +259,9 @@
 "subject": "Anormal Uterin Kanama",
 "sourceType": "Tablo",
 "sourceBox": "PALM–COEIN sınıflaması",
-"question": "PALM grubu yapısal anormal uterin kanama nedenleri nelerdir?",
-"answer": "Polip, adenomyozis, leiomyom ve malignite/hiperplazi.",
-"image": "assets/sources/khd-p19-b2.webp"
+"question": "PALM – COEIN sınıflamasında yapısal nedenler (PALM) nelerdir?",
+"answer": "P = Polip; A = Adenomyozis; L = Leiomyom; M = Malignansi ve hiperplazi.",
+"image": "assets/sources/khd-p19-c2.webp"
 },
 {
 "n": 1750,
@@ -271,9 +271,9 @@
 "subject": "Anormal Uterin Kanama",
 "sourceType": "Tablo",
 "sourceBox": "PALM–COEIN sınıflaması",
-"question": "COEIN grubu yapısal olmayan anormal uterin kanama nedenleri nelerdir?",
-"answer": "Koagülopati, ovulatuvar disfonksiyon, endometriyal nedenler, iyatrojenik nedenler ve henüz sınıflandırılmamış nedenler.",
-"image": "assets/sources/khd-p19-b2.webp"
+"question": "PALM – COEIN sınıflamasında yapısal olmayan nedenler (COEIN) nelerdir?",
+"answer": "C = Koagülopati; O = Ovulatuvar disfonksiyon; E = Endometrial nedenler; I = İyatrojenik; N = Henüz sınıflandırılmamış nedenler.",
+"image": "assets/sources/khd-p19-c2.webp"
 },
 {
 "n": 1751,
@@ -283,9 +283,9 @@
 "subject": "Hiperandrojenizm ve Hirsutizm",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Hiperandrojenizm · normal androjen düzeyleri",
-"question": "Hirsutizmi olan ancak serum testosteron ve DHEA-S düzeyleri normal bulunan hastada kaynakta hangi mekanizma vurgulanmıştır?",
-"answer": "Artmış 5α-redüktaz aktivitesi nedeniyle periferal androjenik aktivite artışı (idiopatik hirsutizm).",
-"image": "assets/sources/khd-p20-b1.webp"
+"question": "Hirsutizmin nedenlerinden idiopatik (periferik) olanın oranı nedir?",
+"answer": "%15-20.",
+"image": "assets/sources/khd-p20-c1.webp"
 },
 {
 "n": 1752,
@@ -295,9 +295,9 @@
 "subject": "Hiperandrojenizm ve Hirsutizm",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Hiperandrojenizm · HAIR-AN",
-"question": "Hiperandrojenizm ve insülin direnci ile birlikte akantozis nigrikans bulunan hastada en olası tanı nedir?",
-"answer": "HAIR-AN sendromu.",
-"image": "assets/sources/khd-p20-b2.webp"
+"question": "Hiperandrojenizm, insülin rezistansı ve akantozis nigrikans varlığında en olası tanı nedir?",
+"answer": "HAIR-AN Sendromu.",
+"image": "assets/sources/khd-p20-c2.webp"
 },
 {
 "n": 1753,
@@ -307,9 +307,9 @@
 "subject": "Hiperandrojenizm ve Hirsutizm",
 "sourceType": "Flash Back",
 "sourceBox": "Hirsutizm nedenleri ve tedavisi",
-"question": "Kaynakta hirsutizm nedenleri hangi ana gruplara ayrılmıştır?",
-"answer": "Over kaynaklı nedenler (özellikle PKOS ve ovaryan tümörler); adrenal nedenler (geç başlangıçlı adrenal hiperplazi, adrenal tümör, Cushing); ilaçlar ve diğer endokrin nedenler.",
-"image": "assets/sources/khd-p20-b1.webp"
+"question": "Hirsutizmin nedenleri nelerdir?",
+"answer": "Ovaryan nedenler (%80) (testosteron yükselir): non-neoplazik (PKOS: hirsutizmin en sık nedeni), neoplastik, gebelikle ilişkili nedenler (gebelik luteoması). Adrenal nedenler (%1-3) (DHEA-S yükselir): geç başlangıçlı adrenal hiperplazi, adrenal tümörler, Cushing. İdiopatik (periferik) (%15-20). İatrojenik nedenler (ilaçlar): danazol, noretindron. Diğer nedenler (bu üçünde SHBG azalır): hiperprolaktinemi, hipotiroidi, akromegali.",
+"image": "assets/sources/khd-p20-c1.webp"
 },
 {
 "n": 1756,
@@ -319,9 +319,9 @@
 "subject": "PKOS ve Ovaryan Hiperstimülasyon",
 "sourceType": "Bilgi kutusu",
 "sourceBox": "PKOS tedavisi",
-"question": "Gebelik istemeyen ve gebelik isteyen PKOS hastasında kaynakta hangi temel tedavi yaklaşımları verilmiştir?",
-"answer": "Gebelik istemeyende kombine oral kontraseptifler ve gerektiğinde antiandrojenler; gebelik isteğinde ovulasyon indüksiyonu (kaynakta klomifen sitrat ve aromataz inhibitörleri belirtilmiştir).",
-"image": "assets/sources/khd-p21-b1.webp"
+"question": "PKOS'ta tedavi seçenekleri nelerdir?",
+"answer": "Gebelik istemeyen PKOS'lu hastada tedavide ilk seçenek: KOK. Gebelik isteyen PKOS'lu ve HAİR sendromlu hastada tedavi: ovulasyon indüksiyonu. Anovulatuvar infertilitede ovulasyon indüksiyonu için ilk tedavi seçenekleri: klomifen sitrat veya letrozol (aromataz inhibitörü). Anormal uterin kanaması olan PKOS'lu hastalarda tedavi: siklik progesteron veya KOK. PKOS'un cilt bulgularının tedavisi: kombine oral kontraseptif + antiandrojen (spironolakton, finasterid) veya GnRH agonistleri.",
+"image": "assets/sources/khd-p21-c1.webp"
 },
 {
 "n": 1759,
@@ -331,9 +331,9 @@
 "subject": "Endometriozis ve Adenomyozis",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Adenomyozis",
-"question": "40 yaş üstü multipar hastada menoraji ve dismenore, muayenede büyük/yuvarlak uterus saptanması hangi tanıyı düşündürür?",
-"answer": "Adenomyozis.",
-"image": "assets/sources/khd-p31-b1.webp"
+"question": "40 yaş üstü, multipar hastada menoraji ve dismenore şikayeti, muayenede büyük, yumuşak uterus varlığında en olası tanı nedir?",
+"answer": "Adenomiyozis.",
+"image": "assets/sources/khd-p31-c1.webp"
 },
 {
 "n": 1760,
@@ -343,9 +343,9 @@
 "subject": "Endometriozis ve Adenomyozis",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Endometriozis",
-"question": "Reprodüktif dönemde kronik pelvik ağrı, dismenore, disparoni ve infertilite; muayenede nodülarite saptanması hangi tanıyı düşündürür?",
+"question": "Reprodüktif dönemde hastada kronik pelvik ağrı, dismenore, disparoni şikayeti, infertilite problemi, muayenede nodülarite saptanması ve ultrasonografide overde endometrioma varlığında en olası tanı nedir?",
 "answer": "Endometriozis.",
-"image": "assets/sources/khd-p31-b2.webp"
+"image": "assets/sources/khd-p31-c2.webp"
 },
 {
 "n": 1762,
@@ -355,9 +355,9 @@
 "subject": "Endometriozis ve Adenomyozis",
 "sourceType": "Flash Back",
 "sourceBox": "Endometriozis ilişkili değişiklikler",
-"question": "Kaynakta endometriozis odağında hormon reseptörleri ve inflamasyonla ilgili hangi değişiklikler vurgulanmıştır?",
-"answer": "Progesteron reseptörlerinde azalma/direnç, östrojenik etkinlikte artış ve lokal inflamatuvar yanıt vurgulanmıştır.",
-"image": "assets/sources/khd-p31-b3.webp"
+"question": "Endometriotik dokularda meydana gelen değişiklikler nelerdir?",
+"answer": "17-β HSD tip I ekspresyonu aşırı yüksek; 17-β HSD tip II ekspresyonu bozulmuş; progesteron reseptör konsantrasyonları düşük; ER-beta aşırı yapılması ve ER-alfaların baskılanması; prostaglandin E2 üretimi artmış; artan PgE2 lokal aromataz aktivitesini arttırır.",
+"image": "assets/sources/khd-p31-c3.webp"
 },
 {
 "n": 1763,
@@ -367,9 +367,9 @@
 "subject": "Myom ve Pelvik Kitleler",
 "sourceType": "Flash Back",
 "sourceBox": "Myom dejenerasyonları",
-"question": "Gebelikte en sık görülen myom dejenerasyonu hangisidir?",
+"question": "Gebelerde en sık görülen myom dejenerasyonu hangisidir?",
 "answer": "Kırmızı (karneöz) dejenerasyon.",
-"image": "assets/sources/khd-p33-b1.webp"
+"image": "assets/sources/khd-p33-c1.webp"
 },
 {
 "n": 1764,
@@ -379,9 +379,9 @@
 "subject": "Myom ve Pelvik Kitleler",
 "sourceType": "Tablo",
 "sourceBox": "Myomların FIGO sınıflaması",
-"question": "FIGO sınıflamasında Tip 0–2 myomlar uterin kaviteyle ilişkilerine göre nasıl tanımlanır?",
-"answer": "Tip 0: tamamen intrakaviter, saplı. Tip 1: submüköz, intramural kısmı <%50. Tip 2: submüköz, intramural kısmı ≥%50.",
-"image": "assets/sources/khd-p33-b2.webp"
+"question": "Submukoz myomlar hangi FIGO tiplerini kapsar?",
+"answer": "Tip 0, I, II ve III.",
+"image": "assets/sources/khd-p33-c2.webp"
 },
 {
 "n": 1765,
@@ -391,9 +391,9 @@
 "subject": "Myom ve Pelvik Kitleler",
 "sourceType": "Bilgi kutusu",
 "sourceBox": "Myom ve gebelik",
-"question": "Gebelikte myomların kaynakta sayılan önemli komplikasyonları nelerdir?",
-"answer": "Ağrı ve dejenerasyon, düşük, erken doğum, malprezentasyon, plasenta dekolmanı ve postpartum atoni/kanama.",
-"image": "assets/sources/khd-p33-b1.webp"
+"question": "En nadir görülen myom dejenerasyonu hangisidir?",
+"answer": "Malign (sarkomatöz) dejenerasyon.",
+"image": "assets/sources/khd-p33-c1.webp"
 },
 {
 "n": 1770,
@@ -403,9 +403,9 @@
 "subject": "İnfertilite",
 "sourceType": "Flash Back",
 "sourceBox": "Spermiyogram terminolojisi",
-"question": "Azoospermi, oligozoospermi, astenozoospermi ve teratozoospermi neyi ifade eder?",
-"answer": "Azoospermi: ejakülattaki sperm yokluğu. Oligozoospermi: sperm sayısının azlığı. Astenozoospermi: motilitenin azalması. Teratozoospermi: anormal morfolojili sperm oranının artması.",
-"image": "assets/sources/khd-p22-b1.webp"
+"question": "Aspermi, azoospermi, oligozoospermi, astenozoospermi ve teratozoospermi neyi ifade eder?",
+"answer": "Aspermi: ejakulatın olmaması. Azoospermi: ejakulatta sperm olmaması. Oligozoospermi: sperm sayısının az olması. Astenozoospermi: sperm motilitesinin az olması. Teratozoospermi: anormal morfolojideki spermin artışı.",
+"image": "assets/sources/khd-p22-c1.webp"
 },
 {
 "n": 1776,
@@ -415,9 +415,9 @@
 "subject": "Kontrasepsiyon",
 "sourceType": "Flash Back",
 "sourceBox": "KOK ve tromboz / metabolik etkiler",
-"question": "Kaynakta kombine oral kontraseptif kullanımının koagülasyon ve lipid profili üzerindeki etkileri nasıl belirtilmiştir?",
-"answer": "Koagülasyon faktörlerinde artış ve antitrombin düzeyinde azalma; total kolesterol/HDL artışı ve LDL azalması şeklinde etkiler listelenmiştir.",
-"image": "assets/sources/khd-p26-b1.webp"
+"question": "KOK'a bağlı oluşan endokrin ve metabolik değişiklikler nelerdir?",
+"answer": "Koagülasyon faktörleri artar; antitrombin azalır; total kolesterol artar, HDL artar, LDL azalır; trigliserid artar; glukoz ve insülin artar; TBG artar, total tiroksin artar; serbest tiroksin değişmez, T3 resin alımı azalır; kortizol artar; sedimentasyon artar; total bilirubin ve ALP azalır; kreatin ve globülin değişmez; A vitamini artar; C vitamini ve B6 vitamini azalır.",
+"image": "assets/sources/khd-p26-c1.webp"
 },
 {
 "n": 1777,
@@ -427,9 +427,9 @@
 "subject": "Kontrasepsiyon",
 "sourceType": "Flash Back",
 "sourceBox": "KOK ve kanser ilişkisi",
-"question": "Kaynakta kombine oral kontraseptif kullanımının hangi kanser risklerini azalttığı belirtilmiştir?",
-"answer": "Endometriyum, over ve kolorektal kanser riskinde azalma belirtilmiştir.",
-"image": "assets/sources/khd-p26-b2.webp"
+"question": "KOK kullanımı hangi kanserlerin riskini azaltır?",
+"answer": "Epitelial over kanserini, endometriyum kanserini, kolorektal kanserleri ve tükrük bezi kanserini azaltırlar.",
+"image": "assets/sources/khd-p26-c2.webp"
 },
 {
 "n": 1782,
@@ -439,9 +439,9 @@
 "subject": "Menopoz",
 "sourceType": "Bilgi kutusu",
 "sourceBox": "Hormon replasman tedavisi",
-"question": "Kaynakta östrojenin kesinlikle kullanılmaması gereken başlıca durumlar nelerdir?",
-"answer": "Aktif veya geçirilmiş meme kanseri, östrojen bağımlı malignite, nedeni açıklanmamış vajinal kanama, aktif tromboembolik hastalık ve aktif ciddi karaciğer hastalığı.",
-"image": "assets/sources/khd-p30-b1.webp"
+"question": "Östrojenin kesinlikle kullanılmaması gereken durumlar nelerdir?",
+"answer": "1. Tanı konmamış uterin kanama; 2. Bilinen veya şüphelenilen meme kanseri ya da meme kanseri geçirmiş olmak; 3. Bilinen veya şüphelenilen östrojen bağımlı neoplaziler; 4. Aktif veya geçirilmiş DVT, pulmoner emboli; 5. Aktif ya da geçirilmiş inme, MI veya TIA; 6. Bilinen trombofili; 7. Karaciğer hastalıkları veya karaciğer fonksiyon bozuklukları; 8. Tedavi edilmemiş hipertansiyon; 9. Östrojene karşı hipersensitivite; 10. Bilinen veya şüphelenilen gebelik hali.",
+"image": "assets/sources/khd-p30-c1.webp"
 },
 {
 "n": 1785,
@@ -451,9 +451,9 @@
 "subject": "Vajinit ve Pelvik Enfeksiyonlar",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Trikomonas vajiniti",
-"question": "Aşırı köpüklü, pürülan ve kötü kokulu akıntı ile vajinal pH >5 olan hastada en olası tanı nedir?",
-"answer": "Trikomonas vajiniti.",
-"image": "assets/sources/khd-p36-b1.webp"
+"question": "Aşırı köpüklü pürülan kötü kokulu akıntı, vajinal pH>5.0 ve servikste çilek görüntüsü (kolpitis makularis) varlığında en olası tanı nedir?",
+"answer": "Trichomonas vajiniti.",
+"image": "assets/sources/khd-p36-c1.webp"
 },
 {
 "n": 1787,
@@ -463,9 +463,9 @@
 "subject": "Vajinit ve Pelvik Enfeksiyonlar",
 "sourceType": "Bilgi kutusu",
 "sourceBox": "Bakteriyel vajinozis",
-"question": "Bakteriyel vajinoziste kaynakta tanı için öne çıkarılan Amsel kriterleri nelerdir?",
-"answer": "Homojen vajinal akıntı, vajinal pH >4,5, pozitif whiff testi ve clue hücreleri. Kaynakta kültürün tanıda yeri olmadığı belirtilmiştir.",
-"image": "assets/sources/khd-p36-b2.webp"
+"question": "AMSEL tanı kriterleri nelerdir?",
+"answer": "Gri-beyaz, sulu, vajen duvarına yapışık vajinal akıntı; vajinal pH >4.5; clue cell (tanıda en güvenilir kriter); pozitif whiff testi. NOT: Kültürün tanıda yeri yoktur.",
+"image": "assets/sources/khd-p36-c2.webp"
 },
 {
 "n": 1807,
@@ -475,9 +475,9 @@
 "subject": "Plasenta ve Fetal Gelişim",
 "sourceType": "Bilgi kutusu",
 "sourceBox": "İmplantasyon sırasında anne-fetus bağlantısı",
-"question": "Endometriyumda blastokist implantasyonu sırasında kaynakta hangi sinyaller ve yapılar vurgulanmıştır?",
-"answer": "Endometriyumda lösemi inhibitör faktör (LIF), koloni uyarıcı faktörler ve follistatin gibi sinyaller; desidua bazalis, kapsülaris ve parietalis ayrımı vurgulanmıştır.",
-"image": "assets/sources/khd-p58-b1.webp"
+"question": "İmplantasyon sırasında endometriyumdan blastokiste gönderilen sinyaller nelerdir?",
+"answer": "Lösemi inhibitör faktör, koloni stimülan faktör, follistatin.",
+"image": "assets/sources/khd-p58-c1.webp"
 },
 {
 "n": 1813,
@@ -487,9 +487,9 @@
 "subject": "Abortuslar ve Gebelik Kaybı",
 "sourceType": "Flash Back",
 "sourceBox": "Gebelikte anti-fosfolipid antikorların yol açtığı durumlar",
-"question": "Anti-fosfolipid antikor sendromunda kaynakta gebelikle ilişkili başlıca klinik sonuçlar nelerdir?",
-"answer": "Tekrarlayan gebelik kaybı, erken/geç fetal kayıp, preterm doğum, preeklampsi ve plasental yetmezlik.",
-"image": "assets/sources/khd-p62-b1.webp"
+"question": "Gebelikte anti-FL antikorların yol açtığı durumlar nelerdir?",
+"answer": "Spontan abortus; tekrarlayan gebelik kayıpları (erken ve geç dönem); preterm doğum (<34. hafta); gestasyonel hipertansiyon, preeklampsi; intrauterin gelişme geriliği, ölü doğum.",
+"image": "assets/sources/khd-p62-c1.webp"
 },
 {
 "n": 1817,
@@ -499,9 +499,9 @@
 "subject": "Ektopik Gebelik",
 "sourceType": "Bilgi kutusu",
 "sourceBox": "Ektopik gebelikte Rh yaklaşımı",
-"question": "Ektopik gebelikte Rh negatif hastaya ilişkin kaynakta hangi önlem vurgulanmıştır?",
-"answer": "Rh negatif ve duyarlanmamış hastaya anti-D immün globulin uygulanması.",
-"image": "assets/sources/khd-p64-b1.webp"
+"question": "Tüm ektopik gebeliklerde hasta Rh (-) ise mutlaka ne yapılmalıdır?",
+"answer": "Anti-D immünglobülin yapılmalıdır.",
+"image": "assets/sources/khd-p64-c1.webp"
 },
 {
 "n": 1819,
@@ -511,9 +511,9 @@
 "subject": "Prenatal Tarama ve Tanı",
 "sourceType": "Flash Back",
 "sourceBox": "NIPT yanlış sonuçları",
-"question": "Non-invaziv prenatal testte yanlış negatifliğe ve yanlış pozitifliğe neden olabilen durumlar kaynakta nasıl ayrılmıştır?",
-"answer": "Yanlış negatif: düşük fetal fraksiyon, maternal obezite, DMAH ve sınırlı plasental mozaizm. Yanlış pozitif: sınırlı plasental mozaizm, anöploid fetüs kaybıyla çoğul gebelik, maternal aneuploidi/mozaizm, maternal malignite ve B12 eksikliği.",
-"image": "assets/sources/khd-p73-b1.webp"
+"question": "Non-invaziv prenatal testte yanlış negatifliğe ve yanlış pozitifliğe neden olabilen durumlar nelerdir?",
+"answer": "Yanlış negatifliğe neden olabilen durumlar: düşük fetal fraksiyon (fetal kromozomal anomali, çoğul gebelik, maternal obezite, DMAH kullanımı); sınırlı plasental mozaizm (normal plasenta, aneuploid fetüs). Yanlış pozitifliğe neden olabilen durumlar: sınırlı plasental mozaizm (normal fetus, aneuploid plasenta); aneuploid fetüs kaybı ile birlikte çoğul gebelik; maternal aneuploidi (47XXX); maternal mozaizm (46XX/45X0) veya fetal mozaizm; maternal malignite (lenfoma, lösemi, meme kanseri, kolon kanseri ve diğerleri); vitamin B12 eksikliği.",
+"image": "assets/sources/khd-p73-c1.webp"
 },
 {
 "n": 1821,
@@ -523,9 +523,9 @@
 "subject": "Prenatal Tarama ve Tanı",
 "sourceType": "Flash Back",
 "sourceBox": "AFP düzeyini değiştiren durumlar",
-"question": "Maternal serum AFP yüksekliği ve düşüklüğü kaynakta hangi durumlarla ilişkilendirilmiştir?",
-"answer": "AFP yüksekliği: nöral tüp defekti, karın duvarı defekti, çoğul gebelik ve gebelik haftasının yanlış hesaplanması. AFP düşüklüğü: özellikle trizomi 21 ve 18 ile ilişkilendirilmiştir.",
-"image": "assets/sources/khd-p73-b2.webp"
+"question": "AFP'nin azaldığı ve arttığı durumlar nelerdir?",
+"answer": "AFP'nin azaldığı durumlar: trizomi 21 veya 18, gestasyonel trofoblastik hastalıklar, fetal ölüm, maternal diyabet, maternal obezite, gebelik yaşının olduğundan büyük hesaplanması. AFP'nin arttığı bazı durumlar: nöral tüp defekti, çoğul gebelik (normal sınır 3.5-4.0 MoM), kistik higroma, batın ön duvar defektleri (omfalosel, gastroşizis), özofageal ve intestinal obstrüksiyon, üriner obstrüksiyon, sakrokoksigeal teratom, preeklampsi, dekolman, oligohidramnios, konjenital cilt defektleri (epidermolizis bülloza), kloaka ekstrofisi, İUGG, gebelik yaşının olduğundan küçük hesaplanması.",
+"image": "assets/sources/khd-p73-c2.webp"
 },
 {
 "n": 1822,
@@ -535,9 +535,9 @@
 "subject": "Fetal İzlem ve Doppler",
 "sourceType": "Flash Back",
 "sourceBox": "Doppler ultrasonografi",
-"question": "Kaynakta fetal ve plasental dolaşımı değerlendiren Doppler damarları hangi durumlarla eşleştirilmiştir?",
-"answer": "Umbilikal arter: İUGG değerlendirmesi. Orta serebral arter: fetal anemi. Duktus venosus: kardiyak fonksiyon. Uterin arter: plasental dolaşım.",
-"image": "assets/sources/khd-p76-b1.webp"
+"question": "Fetal ve plasental dolaşım hakkında bilgi veren Doppler parametreleri nelerdir?",
+"answer": "Umbilikal arter: sadece İUGG'de kullanılır. Orta serebral arter (MCA): fetal anemi tanısında kullanılır. Anormal duktus venosus doppler bulgusu: kardiyak fonksiyon bozukluğunu gösterir. Plasental dolaşım hakkında bilgi veren parametre: uterin arter doppleri.",
+"image": "assets/sources/khd-p76-c1.webp"
 },
 {
 "n": 1829,
@@ -547,9 +547,9 @@
 "subject": "Doğum Eylemi ve Mekanik",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Uterin rüptür",
-"question": "Doğum eyleminde ağrıların birden ortadan kalkması, fetal kalp atımlarının bozulması ve vajinal kanama hangi tanıyı düşündürür?",
+"question": "Doğum eyleminde olan hastada birdenbire doğum ağrılarının ortadan kalkması, fetal kalp atımlarında bozulma ve vajinal kanama görülmesi durumunda akla gelmesi gereken en olası tanı nedir?",
 "answer": "Uterin rüptür.",
-"image": "assets/sources/khd-p81-b1.webp"
+"image": "assets/sources/khd-p81-c1.webp"
 },
 {
 "n": 1830,
@@ -559,9 +559,9 @@
 "subject": "Doğum Eylemi ve Mekanik",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Amniyon sıvı embolisi",
-"question": "Postpartum hastada kanamayla açıklanamayan dispne, hipotansiyon ve DIC gelişmesi hangi tanıyı düşündürür?",
+"question": "Postpartum bir hastada kanama ile ilişkili olmayan dispne, hipotansiyon ve DIC gelişmesi durumunda ilk akla gelmesi gereken tanı nedir?",
 "answer": "Amniyon sıvı embolisi.",
-"image": "assets/sources/khd-p82-b1.webp"
+"image": "assets/sources/khd-p82-c1.webp"
 },
 {
 "n": 1831,
@@ -571,9 +571,9 @@
 "subject": "Doğum Eylemi ve Mekanik",
 "sourceType": "Flash Back",
 "sourceBox": "Medikal tedavide kullanılan uterotonikler",
-"question": "Kaynakta doğum sonrası kanamada kullanılan başlıca uterotonikler ve önemli kontrendikasyonları nelerdir?",
-"answer": "Oksitosin hızlı infüzyonu hipotansiyonda; metilergonovin hipertansiyonda kontrendikedir. Prostaglandin F2α (karboprost), E1 (misoprostol) ve E2 (dinoproston) diğer ajanlar arasında sayılmıştır.",
-"image": "assets/sources/khd-p81-b2.webp"
+"question": "Medikal tedavide kullanılan uterotonikler nelerdir?",
+"answer": "Oksitosin hızlı infüzyon (hipotansiyonda kontrendike); metil ergonovin (hipertansiyonda kontrendike); prostaglandin F2 alfa (karboprost); prostaglandin E1 (misoprostol); prostaglandin E2 (dinoproston); traneksamid asid (ilk 3 saat içinde 1 gr IV kullanım antifibrinolitik etkili).",
+"image": "assets/sources/khd-p81-c2.webp"
 },
 {
 "n": 1832,
@@ -583,9 +583,9 @@
 "subject": "Postpartum Dönem",
 "sourceType": "Flash Back",
 "sourceBox": "Oksitosin",
-"question": "Oksitosinin kaynakta belirtilen etkileri ve önemli yan etkileri nelerdir?",
-"answer": "Uterin kontraksiyonları artırır; kaynakta su retansiyonu/hiponatremi ve hipotansiyon gibi yan etkiler vurgulanmıştır.",
-"image": "assets/sources/khd-p85-b1.webp"
+"question": "Oksitosinin özellikleri nelerdir?",
+"answer": "Yarılanma ömrü 3-5 dakika; iv infüzyon ile kullanılır; yapısı arginin vasopressine benzer; yüksek dozlarda su entoksikasyonu riski; dilüe edilmezse hipotansiyon, miyokardiyal iskemi riski.",
+"image": "assets/sources/khd-p85-c1.webp"
 },
 {
 "n": 1833,
@@ -595,9 +595,9 @@
 "subject": "Postpartum Dönem",
 "sourceType": "Flash Back",
 "sourceBox": "Emzirme ve ilaçlar",
-"question": "Kaynakta emzirme döneminde kontrendike/kaçınılması gereken ilaç gruplarına hangi örnekler verilmiştir?",
-"answer": "Kaynak kutusunda kemoterapötikler, bazı antiepileptikler, radyoaktif iyot ve seçilmiş diğer ilaçlar listelenmiştir; ilaç bazında karar verilmesi gerektiği vurgulanır.",
-"image": "assets/sources/khd-p87-b1.webp"
+"question": "Emzirmenin kontrendike olduğu durumlar nelerdir?",
+"answer": "Alkol kullanımı; HIV enfeksiyonu; aktif tedavisiz tüberküloz; meme kanseri tedavisi; bebekte galaktozemi varlığı; maternal enfeksiyöz mononükleoz (fetus preterm ise); maternal kokain, eroin ve mariuana kullanımı.",
+"image": "assets/sources/khd-p87-c1.webp"
 },
 {
 "n": 1835,
@@ -607,9 +607,9 @@
 "subject": "Gebelik Enfeksiyonları",
 "sourceType": "Tipik Vaka",
 "sourceBox": "Koryoamniyonit",
-"question": "Doğum eyleminde ateş, maternal/fetal taşikardi ve uterin hassasiyet gelişmesi hangi tanıyı düşündürür?",
-"answer": "Koryoamniyonit (intraamniyotik enfeksiyon).",
-"image": "assets/sources/khd-p90-b1.webp"
+"question": "Koryoamnionit gelişimini düşündüren en önemli ve tek güvenilir bulgu nedir?",
+"answer": "38°C üzerinde ateş.",
+"image": "assets/sources/khd-p90-c1.webp"
 },
 {
 "n": 1836,
@@ -619,8 +619,8 @@
 "subject": "Gebelik Enfeksiyonları",
 "sourceType": "Bilgi kutusu",
 "sourceBox": "Koryoamniyonit tanı kriterleri",
-"question": "Kaynakta koryoamniyonit için belirtilen klinik tanı bulguları nelerdir?",
-"answer": "Maternal ateş; uterin hassasiyet; kötü kokulu amniyon sıvısı; maternal/fetal taşikardi ve laboratuvar inflamasyon bulguları. Kaynakta amniyon sıvısında lökosit, CRP ve IL-6 artışı da belirtilmiştir.",
-"image": "assets/sources/khd-p90-b1.webp"
+"question": "Koryoamnionit tanısında bulgular nelerdir?",
+"answer": "38°C üzerinde ateş (koryoamnionit gelişimini düşündüren en önemli ve tek güvenilir bulgu); maternal lökositoz (>18.000/mm3) (tek güvenilir değil); kötü kokulu vajinal akıntı; maternal (100 atım/dk.) ve/veya fetal taşikardi (160 atım/dk.'dan fazla); uterin hassasiyet; amnion sıvısında CRP artışı, lökosit artışı, IL-6 yüksekliği, glukoz azalması, pozitif Gram boyama ve kültür/katalaz pozitifliği.",
+"image": "assets/sources/khd-p90-c1.webp"
 }
 ]
